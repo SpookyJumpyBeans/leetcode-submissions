@@ -469,6 +469,43 @@
       }
     ]
   },
+  "apply-discount-every-n-orders": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "1357",
+      "paid_only": false,
+      "slug": "apply-discount-every-n-orders",
+      "title": "Apply Discount Every n Orders",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "Design",
+          "design"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2206133968,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "85.4 MB",
+        "runtime": "125 ms",
+        "slug": "apply-discount-every-n-orders",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1796005313,
+        "title": "Apply Discount Every n Orders"
+      }
+    ]
+  },
   "array-with-elements-not-equal-to-average-of-neighbors": {
     "question": {
       "difficulty": "Medium",
@@ -5832,6 +5869,55 @@
       }
     ]
   },
+  "find-the-index-of-the-first-occurrence-in-a-string": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "28",
+      "paid_only": false,
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "title": "Find the Index of the First Occurrence in a String",
+      "topics": [
+        [
+          "Two Pointers",
+          "two-pointers"
+        ],
+        [
+          "String",
+          "string"
+        ],
+        [
+          "String Matching",
+          "string-matching"
+        ],
+        [
+          "Z Algorithm",
+          "z-algorithm"
+        ],
+        [
+          "Knuth\u2013Morris\u2013Pratt Algorithm",
+          "knuth-morris-pratt-algorithm"
+        ],
+        [
+          "Boyer\u2013Moore String-Search Algorithm",
+          "boyer-moore-string-search-algorithm"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2204868521,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "42.3 MB",
+        "runtime": "0 ms",
+        "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1795834094,
+        "title": "Find the Index of the First Occurrence in a String"
+      }
+    ]
+  },
   "find-the-largest-almost-missing-integer": {
     "question": {
       "difficulty": "Easy",
@@ -9792,6 +9878,43 @@
         "status": "Accepted",
         "timestamp": 1789922400,
         "title": "Maximum Number of Fish in a Grid"
+      }
+    ]
+  },
+  "maximum-number-of-items-from-sale-i": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "3946",
+      "paid_only": false,
+      "slug": "maximum-number-of-items-from-sale-i",
+      "title": "Maximum Number of Items From Sale I",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ],
+        [
+          "Greedy",
+          "greedy"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2205441900,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "274.3 MB",
+        "runtime": "1584 ms",
+        "slug": "maximum-number-of-items-from-sale-i",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1795915577,
+        "title": "Maximum Number of Items From Sale I"
       }
     ]
   },
@@ -15888,6 +16011,55 @@
       }
     ]
   },
+  "smallest-unique-subarray": {
+    "question": {
+      "difficulty": "Hard",
+      "frontend_id": "3934",
+      "paid_only": false,
+      "slug": "smallest-unique-subarray",
+      "title": "Smallest Unique Subarray",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "Binary Search",
+          "binary-search"
+        ],
+        [
+          "Rolling Hash",
+          "rolling-hash"
+        ],
+        [
+          "Suffix Array",
+          "suffix-array"
+        ],
+        [
+          "Hash Function",
+          "hash-function"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2203541719,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "203.5 MB",
+        "runtime": "517 ms",
+        "slug": "smallest-unique-subarray",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1795651809,
+        "title": "Smallest Unique Subarray"
+      }
+    ]
+  },
   "snapshot-array": {
     "question": {
       "difficulty": "Medium",
@@ -16764,6 +16936,39 @@
         "status": "Accepted",
         "timestamp": 1786987387,
         "title": "Stone Game V"
+      }
+    ]
+  },
+  "stone-removal-game": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "3360",
+      "paid_only": false,
+      "slug": "stone-removal-game",
+      "title": "Stone Removal Game",
+      "topics": [
+        [
+          "Math",
+          "math"
+        ],
+        [
+          "Simulation",
+          "simulation"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2203543326,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "41.7 MB",
+        "runtime": "0 ms",
+        "slug": "stone-removal-game",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1795652256,
+        "title": "Stone Removal Game"
       }
     ]
   },

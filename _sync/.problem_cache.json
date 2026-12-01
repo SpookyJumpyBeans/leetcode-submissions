@@ -271,6 +271,27 @@
       ]
     ]
   },
+  "apply-discount-every-n-orders": {
+    "difficulty": "Medium",
+    "frontend_id": "1357",
+    "paid_only": false,
+    "slug": "apply-discount-every-n-orders",
+    "title": "Apply Discount Every n Orders",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Design",
+        "design"
+      ]
+    ]
+  },
   "array-with-elements-not-equal-to-average-of-neighbors": {
     "difficulty": "Medium",
     "frontend_id": "1968",
@@ -3430,6 +3451,39 @@
       ]
     ]
   },
+  "find-the-index-of-the-first-occurrence-in-a-string": {
+    "difficulty": "Easy",
+    "frontend_id": "28",
+    "paid_only": false,
+    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+    "title": "Find the Index of the First Occurrence in a String",
+    "topics": [
+      [
+        "Two Pointers",
+        "two-pointers"
+      ],
+      [
+        "String",
+        "string"
+      ],
+      [
+        "String Matching",
+        "string-matching"
+      ],
+      [
+        "Z Algorithm",
+        "z-algorithm"
+      ],
+      [
+        "Knuth\u2013Morris\u2013Pratt Algorithm",
+        "knuth-morris-pratt-algorithm"
+      ],
+      [
+        "Boyer\u2013Moore String-Search Algorithm",
+        "boyer-moore-string-search-algorithm"
+      ]
+    ]
+  },
   "find-the-largest-almost-missing-integer": {
     "difficulty": "Easy",
     "frontend_id": "3471",
@@ -5821,6 +5875,27 @@
       [
         "Matrix",
         "matrix"
+      ]
+    ]
+  },
+  "maximum-number-of-items-from-sale-i": {
+    "difficulty": "Medium",
+    "frontend_id": "3946",
+    "paid_only": false,
+    "slug": "maximum-number-of-items-from-sale-i",
+    "title": "Maximum Number of Items From Sale I",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ],
+      [
+        "Greedy",
+        "greedy"
       ]
     ]
   },
@@ -9381,6 +9456,39 @@
       ]
     ]
   },
+  "smallest-unique-subarray": {
+    "difficulty": "Hard",
+    "frontend_id": "3934",
+    "paid_only": false,
+    "slug": "smallest-unique-subarray",
+    "title": "Smallest Unique Subarray",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Binary Search",
+        "binary-search"
+      ],
+      [
+        "Rolling Hash",
+        "rolling-hash"
+      ],
+      [
+        "Suffix Array",
+        "suffix-array"
+      ],
+      [
+        "Hash Function",
+        "hash-function"
+      ]
+    ]
+  },
   "snapshot-array": {
     "difficulty": "Medium",
     "frontend_id": "1146",
@@ -9950,6 +10058,23 @@
       [
         "Game Theory",
         "game-theory"
+      ]
+    ]
+  },
+  "stone-removal-game": {
+    "difficulty": "Easy",
+    "frontend_id": "3360",
+    "paid_only": false,
+    "slug": "stone-removal-game",
+    "title": "Stone Removal Game",
+    "topics": [
+      [
+        "Math",
+        "math"
+      ],
+      [
+        "Simulation",
+        "simulation"
       ]
     ]
   },

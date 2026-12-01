@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**480 problems solved** &nbsp;·&nbsp; 131 Easy &nbsp;·&nbsp; 281 Medium &nbsp;·&nbsp; 68 Hard
+**485 problems solved** &nbsp;·&nbsp; 133 Easy &nbsp;·&nbsp; 283 Medium &nbsp;·&nbsp; 69 Hard
 
 Languages: C++, Java, MySQL
 
 46 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-11-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-01 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **2 day streak** (since Nov 28) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **154** active days
+🔥 **3 day streak** (since Nov 28) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **155** active days
 
-![1042 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-11-30)
+![1043 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-01)
 
-<sub>**1042** submissions in the last 53 weeks, by UTC day. Updated 2026-11-30.</sub>
+<sub>**1043** submissions in the last 53 weeks, by UTC day. Updated 2026-12-01.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (3)
@@ -178,7 +178,7 @@ _Last synced 2026-11-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 463 | [Island Perimeter](depth-first-search/0463-island-perimeter) | Easy | [C++](depth-first-search/0463-island-perimeter/solution.cpp) |
 | 733 | [Flood Fill](depth-first-search/0733-flood-fill) | Easy | [Java](depth-first-search/0733-flood-fill/solution.java) |
 
-## Design (11)
+## Design (12)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -188,6 +188,7 @@ _Last synced 2026-11-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 380 | [Insert Delete GetRandom O(1)](design/0380-insert-delete-getrandom-o1) | Medium | [Java](design/0380-insert-delete-getrandom-o1/solution.java) |
 | 981 | [Time Based Key-Value Store](design/0981-time-based-key-value-store) | Medium | [C++](design/0981-time-based-key-value-store/solution.cpp) [Java](design/0981-time-based-key-value-store/solution.java) |
 | 1146 | [Snapshot Array](design/1146-snapshot-array) | Medium | [Java](design/1146-snapshot-array/solution.java) |
+| 1357 | [Apply Discount Every n Orders](design/1357-apply-discount-every-n-orders) | Medium | [Java](design/1357-apply-discount-every-n-orders/solution.java) |
 | 1603 | [Design Parking System](design/1603-design-parking-system) | Easy | [Java](design/1603-design-parking-system/solution.java) |
 | 1865 | [Finding Pairs With a Certain Sum](design/1865-finding-pairs-with-a-certain-sum) | Medium | [Java](design/1865-finding-pairs-with-a-certain-sum/solution.java) |
 | 2502 | [Design Memory Allocator](design/2502-design-memory-allocator) | Medium | [Java](design/2502-design-memory-allocator/solution.java) |
@@ -213,7 +214,7 @@ _Last synced 2026-11-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1756 | [Design Most Recently Used Queue](doubly-linked-list/1756-design-most-recently-used-queue) | Medium | [Java](doubly-linked-list/1756-design-most-recently-used-queue/solution.java) |
 | 2296 | [Design a Text Editor](doubly-linked-list/2296-design-a-text-editor) | Hard | [Java](doubly-linked-list/2296-design-a-text-editor/solution.java) |
 
-## Dynamic Programming (70)
+## Dynamic Programming (71)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -287,6 +288,7 @@ _Last synced 2026-11-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3459 | [Length of Longest V-Shaped Diagonal Segment](dynamic-programming/3459-length-of-longest-v-shaped-diagonal-segment) | Hard | [Java](dynamic-programming/3459-length-of-longest-v-shaped-diagonal-segment/solution.java) |
 | 3524 | [Find X Value of Array I](dynamic-programming/3524-find-x-value-of-array-i) | Medium | [Java](dynamic-programming/3524-find-x-value-of-array-i/solution.java) |
 | 3665 | [Twisted Mirror Path Count](dynamic-programming/3665-twisted-mirror-path-count) | Medium | [Java](dynamic-programming/3665-twisted-mirror-path-count/solution.java) |
+| 3946 | [Maximum Number of Items From Sale I](dynamic-programming/3946-maximum-number-of-items-from-sale-i) | Medium | [Java](dynamic-programming/3946-maximum-number-of-items-from-sale-i/solution.java) |
 
 ## Enumeration (2)
 
@@ -354,11 +356,10 @@ _Last synced 2026-11-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2567 | [Minimum Score by Changing Two Elements](greedy/2567-minimum-score-by-changing-two-elements) | Medium | [Java](greedy/2567-minimum-score-by-changing-two-elements/solution.java) |
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](greedy/3720-lexicographically-smallest-permutation-greater-than-target) | Medium | [Java](greedy/3720-lexicographically-smallest-permutation-greater-than-target/solution.java) |
 
-## Hash Function (3)
+## Hash Function (2)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
-| 572 | [Subtree of Another Tree](hash-function/0572-subtree-of-another-tree) | Easy | [Java](hash-function/0572-subtree-of-another-tree/solution.java) |
 | 705 | [Design HashSet](hash-function/0705-design-hashset) | Easy | [Java](hash-function/0705-design-hashset/solution.java) |
 | 706 | [Design HashMap](hash-function/0706-design-hashmap) | Easy | [Java](hash-function/0706-design-hashmap/solution.java) |
 
@@ -534,12 +535,13 @@ _Last synced 2026-11-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 649 | [Dota2 Senate](queue/0649-dota2-senate) | Medium | [Java](queue/0649-dota2-senate/solution.java) |
 | 3191 | [Minimum Operations to Make Binary Array Elements Equal to One I](queue/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) | Medium | [Java](queue/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/solution.java) |
 
-## Rolling Hash (2)
+## Rolling Hash (3)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 187 | [Repeated DNA Sequences](rolling-hash/0187-repeated-dna-sequences) | Medium | [Java](rolling-hash/0187-repeated-dna-sequences/solution.java) |
 | 1062 | [Longest Repeating Substring](rolling-hash/1062-longest-repeating-substring) | Medium | [Java](rolling-hash/1062-longest-repeating-substring/solution.java) |
+| 3934 | [Smallest Unique Subarray](rolling-hash/3934-smallest-unique-subarray) | Hard | [Java](rolling-hash/3934-smallest-unique-subarray/solution.java) |
 
 ## Segment Tree (4)
 
@@ -561,7 +563,7 @@ _Last synced 2026-11-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1514 | [Path with Maximum Probability](shortest-path/1514-path-with-maximum-probability) | Medium | [Java](shortest-path/1514-path-with-maximum-probability/solution.java) |
 | 2976 | [Minimum Cost to Convert String I](shortest-path/2976-minimum-cost-to-convert-string-i) | Medium | [Java](shortest-path/2976-minimum-cost-to-convert-string-i/solution.java) |
 
-## Simulation (7)
+## Simulation (8)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -571,6 +573,7 @@ _Last synced 2026-11-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1929 | [Concatenation of Array](simulation/1929-concatenation-of-array) | Easy | [Java](simulation/1929-concatenation-of-array/solution.java) |
 | 2243 | [Calculate Digit Sum of a String](simulation/2243-calculate-digit-sum-of-a-string) | Easy | [Java](simulation/2243-calculate-digit-sum-of-a-string/solution.java) |
 | 3069 | [Distribute Elements Into Two Arrays I](simulation/3069-distribute-elements-into-two-arrays-i) | Easy | [C++](simulation/3069-distribute-elements-into-two-arrays-i/solution.cpp) |
+| 3360 | [Stone Removal Game](simulation/3360-stone-removal-game) | Easy | [Java](simulation/3360-stone-removal-game/solution.java) |
 | 3498 | [Reverse Degree of a String](simulation/3498-reverse-degree-of-a-string) | Easy | [Java](simulation/3498-reverse-degree-of-a-string/solution.java) |
 
 ## Sliding Window (8)
@@ -635,6 +638,13 @@ _Last synced 2026-11-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2124 | [Check if All A's Appears Before All B's](string/2124-check-if-all-as-appears-before-all-bs) | Easy | [Java](string/2124-check-if-all-as-appears-before-all-bs/solution.java) |
 | 2942 | [Find Words Containing Character](string/2942-find-words-containing-character) | Easy | [Java](string/2942-find-words-containing-character/solution.java) |
 | 3019 | [Number of Changing Keys](string/3019-number-of-changing-keys) | Easy | [Java](string/3019-number-of-changing-keys/solution.java) |
+
+## String Matching (2)
+
+| # | Problem | Difficulty | Solutions |
+| --- | --- | --- | --- |
+| 28 | [Find the Index of the First Occurrence in a String](string-matching/0028-find-the-index-of-the-first-occurrence-in-a-string) | Easy | [Java](string-matching/0028-find-the-index-of-the-first-occurrence-in-a-string/solution.java) |
+| 572 | [Subtree of Another Tree](string-matching/0572-subtree-of-another-tree) | Easy | [Java](string-matching/0572-subtree-of-another-tree/solution.java) |
 
 ## Tree (35)
 
