@@ -16011,6 +16011,59 @@
       }
     ]
   },
+  "smallest-string-with-swaps": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "1202",
+      "paid_only": false,
+      "slug": "smallest-string-with-swaps",
+      "title": "Smallest String With Swaps",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Depth-First Search",
+          "depth-first-search"
+        ],
+        [
+          "Breadth-First Search",
+          "breadth-first-search"
+        ],
+        [
+          "Union-Find",
+          "union-find"
+        ],
+        [
+          "Sorting",
+          "sorting"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2208242378,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "101.7 MB",
+        "runtime": "93 ms",
+        "slug": "smallest-string-with-swaps",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1796253357,
+        "title": "Smallest String With Swaps"
+      }
+    ]
+  },
   "smallest-unique-subarray": {
     "question": {
       "difficulty": "Hard",
@@ -18080,6 +18133,63 @@
         "status": "Accepted",
         "timestamp": 1770449054,
         "title": "Ugly Number II"
+      }
+    ]
+  },
+  "ugly-number-iii": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "1201",
+      "paid_only": false,
+      "slug": "ugly-number-iii",
+      "title": "Ugly Number III",
+      "topics": [
+        [
+          "Math",
+          "math"
+        ],
+        [
+          "Binary Search",
+          "binary-search"
+        ],
+        [
+          "Combinatorics",
+          "combinatorics"
+        ],
+        [
+          "Number Theory",
+          "number-theory"
+        ],
+        [
+          "Least Common Multiple",
+          "least-common-multiple"
+        ],
+        [
+          "Euclidean Algorithm",
+          "euclidean-algorithm"
+        ],
+        [
+          "Greatest Common Divisor",
+          "greatest-common-divisor"
+        ],
+        [
+          "Inclusion-Exclusion Principle",
+          "inclusion-exclusion-principle"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2208250695,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "41.8 MB",
+        "runtime": "0 ms",
+        "slug": "ugly-number-iii",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1796255993,
+        "title": "Ugly Number III"
       }
     ]
   },

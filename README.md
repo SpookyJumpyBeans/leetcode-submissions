@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**485 problems solved** &nbsp;·&nbsp; 133 Easy &nbsp;·&nbsp; 283 Medium &nbsp;·&nbsp; 69 Hard
+**487 problems solved** &nbsp;·&nbsp; 133 Easy &nbsp;·&nbsp; 285 Medium &nbsp;·&nbsp; 69 Hard
 
 Languages: C++, Java, MySQL
 
 46 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-02 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-03 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-**No active streak**, last solved Nov 30 &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **155** active days
+🔥 **1 day streak** &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **156** active days
 
-![1043 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-02)
+![1046 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-03)
 
-<sub>**1043** submissions in the last 53 weeks, by UTC day. Updated 2026-12-02.</sub>
+<sub>**1046** submissions in the last 53 weeks, by UTC day. Updated 2026-12-03.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (3)
@@ -129,11 +129,12 @@ _Last synced 2026-12-02 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 347 | [Top K Frequent Elements](bucket-sort/0347-top-k-frequent-elements) | Medium | [Java](bucket-sort/0347-top-k-frequent-elements/solution.java) |
 | 451 | [Sort Characters By Frequency](bucket-sort/0451-sort-characters-by-frequency) | Medium | [Java](bucket-sort/0451-sort-characters-by-frequency/solution.java) |
 
-## Combinatorics (3)
+## Combinatorics (4)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 62 | [Unique Paths](combinatorics/0062-unique-paths) | Medium | [Java](combinatorics/0062-unique-paths/solution.java) |
+| 1201 | [Ugly Number III](combinatorics/1201-ugly-number-iii) | Medium | [Java](combinatorics/1201-ugly-number-iii/solution.java) |
 | 1621 | [Number of Sets of K Non-Overlapping Line Segments](combinatorics/1621-number-of-sets-of-k-non-overlapping-line-segments) | Medium | [Java](combinatorics/1621-number-of-sets-of-k-non-overlapping-line-segments/solution.java) |
 | 1863 | [Sum of All Subset XOR Totals](combinatorics/1863-sum-of-all-subset-xor-totals) | Easy | [Java](combinatorics/1863-sum-of-all-subset-xor-totals/solution.java) |
 
@@ -728,7 +729,7 @@ _Last synced 2026-12-02 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 977 | [Squares of a Sorted Array](two-pointers/0977-squares-of-a-sorted-array) | Easy | [Java](two-pointers/0977-squares-of-a-sorted-array/solution.java) |
 | 1768 | [Merge Strings Alternately](two-pointers/1768-merge-strings-alternately) | Easy | [Java](two-pointers/1768-merge-strings-alternately/solution.java) |
 
-## Union-Find (21)
+## Union-Find (22)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -744,6 +745,7 @@ _Last synced 2026-12-02 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 778 | [Swim in Rising Water](union-find/0778-swim-in-rising-water) | Hard | [Java](union-find/0778-swim-in-rising-water/solution.java) |
 | 827 | [Making A Large Island](union-find/0827-making-a-large-island) | Hard | [Java](union-find/0827-making-a-large-island/solution.java) |
 | 959 | [Regions Cut By Slashes](union-find/0959-regions-cut-by-slashes) | Medium | [Java](union-find/0959-regions-cut-by-slashes/solution.java) |
+| 1202 | [Smallest String With Swaps](union-find/1202-smallest-string-with-swaps) | Medium | [Java](union-find/1202-smallest-string-with-swaps/solution.java) |
 | 1267 | [Count Servers that Communicate](union-find/1267-count-servers-that-communicate) | Medium | [Java](union-find/1267-count-servers-that-communicate/solution.java) |
 | 1489 | [Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree](union-find/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) | Hard | [Java](union-find/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/solution.java) |
 | 1584 | [Min Cost to Connect All Points](union-find/1584-min-cost-to-connect-all-points) | Medium | [Java](union-find/1584-min-cost-to-connect-all-points/solution.java) |
