@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**487 problems solved** &nbsp;·&nbsp; 133 Easy &nbsp;·&nbsp; 285 Medium &nbsp;·&nbsp; 69 Hard
+**489 problems solved** &nbsp;·&nbsp; 133 Easy &nbsp;·&nbsp; 286 Medium &nbsp;·&nbsp; 70 Hard
 
 Languages: C++, Java, MySQL
 
 46 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-03 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-04 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **1 day streak** &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **156** active days
+🔥 **2 day streak** (since Dec 2) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **157** active days
 
-![1046 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-03)
+![1049 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-04)
 
-<sub>**1046** submissions in the last 53 weeks, by UTC day. Updated 2026-12-03.</sub>
+<sub>**1049** submissions in the last 53 weeks, by UTC day. Updated 2026-12-04.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (3)
@@ -215,7 +215,7 @@ _Last synced 2026-12-03 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1756 | [Design Most Recently Used Queue](doubly-linked-list/1756-design-most-recently-used-queue) | Medium | [Java](doubly-linked-list/1756-design-most-recently-used-queue/solution.java) |
 | 2296 | [Design a Text Editor](doubly-linked-list/2296-design-a-text-editor) | Hard | [Java](doubly-linked-list/2296-design-a-text-editor/solution.java) |
 
-## Dynamic Programming (71)
+## Dynamic Programming (72)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -289,6 +289,7 @@ _Last synced 2026-12-03 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3459 | [Length of Longest V-Shaped Diagonal Segment](dynamic-programming/3459-length-of-longest-v-shaped-diagonal-segment) | Hard | [Java](dynamic-programming/3459-length-of-longest-v-shaped-diagonal-segment/solution.java) |
 | 3524 | [Find X Value of Array I](dynamic-programming/3524-find-x-value-of-array-i) | Medium | [Java](dynamic-programming/3524-find-x-value-of-array-i/solution.java) |
 | 3665 | [Twisted Mirror Path Count](dynamic-programming/3665-twisted-mirror-path-count) | Medium | [Java](dynamic-programming/3665-twisted-mirror-path-count/solution.java) |
+| 3693 | [Climbing Stairs II](dynamic-programming/3693-climbing-stairs-ii) | Medium | [Java](dynamic-programming/3693-climbing-stairs-ii/solution.java) |
 | 3946 | [Maximum Number of Items From Sale I](dynamic-programming/3946-maximum-number-of-items-from-sale-i) | Medium | [Java](dynamic-programming/3946-maximum-number-of-items-from-sale-i/solution.java) |
 
 ## Enumeration (2)
@@ -317,7 +318,7 @@ _Last synced 2026-12-03 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 836 | [Rectangle Overlap](geometry/0836-rectangle-overlap) | Easy | [Java](geometry/0836-rectangle-overlap/solution.java) |
 | 973 | [K Closest Points to Origin](geometry/0973-k-closest-points-to-origin) | Medium | [Java](geometry/0973-k-closest-points-to-origin/solution.java) |
 
-## Graph Theory (13)
+## Graph Theory (14)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -329,6 +330,7 @@ _Last synced 2026-12-03 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 802 | [Find Eventual Safe States](graph/0802-find-eventual-safe-states) | Medium | [Java](graph/0802-find-eventual-safe-states/solution.java) |
 | 997 | [Find the Town Judge](graph/0997-find-the-town-judge) | Easy | [C++](graph/0997-find-the-town-judge/solution.cpp) |
 | 1129 | [Shortest Path with Alternating Colors](graph/1129-shortest-path-with-alternating-colors) | Medium | [Java](graph/1129-shortest-path-with-alternating-colors/solution.java) |
+| 1203 | [Sort Items by Groups Respecting Dependencies](graph/1203-sort-items-by-groups-respecting-dependencies) | Hard | [Java](graph/1203-sort-items-by-groups-respecting-dependencies/solution.java) |
 | 1462 | [Course Schedule IV](graph/1462-course-schedule-iv) | Medium | [C++](graph/1462-course-schedule-iv/solution.cpp) |
 | 2115 | [Find All Possible Recipes from Given Supplies](graph/2115-find-all-possible-recipes-from-given-supplies) | Medium | [Java](graph/2115-find-all-possible-recipes-from-given-supplies/solution.java) |
 | 2359 | [Find Closest Node to Given Two Nodes](graph/2359-find-closest-node-to-given-two-nodes) | Medium | [Java](graph/2359-find-closest-node-to-given-two-nodes/solution.java) |

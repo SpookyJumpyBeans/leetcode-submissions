@@ -2131,6 +2131,39 @@
       }
     ]
   },
+  "climbing-stairs-ii": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "3693",
+      "paid_only": false,
+      "slug": "climbing-stairs-ii",
+      "title": "Climbing Stairs II",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2208912477,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "130.2 MB",
+        "runtime": "59 ms",
+        "slug": "climbing-stairs-ii",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1796330264,
+        "title": "Climbing Stairs II"
+      }
+    ]
+  },
   "clone-graph": {
     "question": {
       "difficulty": "Medium",
@@ -16337,6 +16370,51 @@
         "status": "Accepted",
         "timestamp": 1788566040,
         "title": "Sort Colors"
+      }
+    ]
+  },
+  "sort-items-by-groups-respecting-dependencies": {
+    "question": {
+      "difficulty": "Hard",
+      "frontend_id": "1203",
+      "paid_only": false,
+      "slug": "sort-items-by-groups-respecting-dependencies",
+      "title": "Sort Items by Groups Respecting Dependencies",
+      "topics": [
+        [
+          "Depth-First Search",
+          "depth-first-search"
+        ],
+        [
+          "Breadth-First Search",
+          "breadth-first-search"
+        ],
+        [
+          "Graph Theory",
+          "graph"
+        ],
+        [
+          "Topological Sort",
+          "topological-sort"
+        ],
+        [
+          "Directed Acyclic Graph",
+          "directed-acyclic-graph"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2208266224,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "68.2 MB",
+        "runtime": "24 ms",
+        "slug": "sort-items-by-groups-respecting-dependencies",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1796260386,
+        "title": "Sort Items by Groups Respecting Dependencies"
       }
     ]
   },

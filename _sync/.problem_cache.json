@@ -1224,6 +1224,23 @@
       ]
     ]
   },
+  "climbing-stairs-ii": {
+    "difficulty": "Medium",
+    "frontend_id": "3693",
+    "paid_only": false,
+    "slug": "climbing-stairs-ii",
+    "title": "Climbing Stairs II",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ]
+    ]
+  },
   "clone-graph": {
     "difficulty": "Medium",
     "frontend_id": "133",
@@ -9672,6 +9689,35 @@
       [
         "Bubble Sort",
         "bubble-sort"
+      ]
+    ]
+  },
+  "sort-items-by-groups-respecting-dependencies": {
+    "difficulty": "Hard",
+    "frontend_id": "1203",
+    "paid_only": false,
+    "slug": "sort-items-by-groups-respecting-dependencies",
+    "title": "Sort Items by Groups Respecting Dependencies",
+    "topics": [
+      [
+        "Depth-First Search",
+        "depth-first-search"
+      ],
+      [
+        "Breadth-First Search",
+        "breadth-first-search"
+      ],
+      [
+        "Graph Theory",
+        "graph"
+      ],
+      [
+        "Topological Sort",
+        "topological-sort"
+      ],
+      [
+        "Directed Acyclic Graph",
+        "directed-acyclic-graph"
       ]
     ]
   },
