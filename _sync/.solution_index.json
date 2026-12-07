@@ -14515,6 +14515,43 @@
       }
     ]
   },
+  "resulting-string-after-adjacent-removals": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "3561",
+      "paid_only": false,
+      "slug": "resulting-string-after-adjacent-removals",
+      "title": "Resulting String After Adjacent Removals",
+      "topics": [
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Stack",
+          "stack"
+        ],
+        [
+          "Simulation",
+          "simulation"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2210494454,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "50.4 MB",
+        "runtime": "2383 ms",
+        "slug": "resulting-string-after-adjacent-removals",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1796528822,
+        "title": "Resulting String After Adjacent Removals"
+      }
+    ]
+  },
   "reverse-bits": {
     "question": {
       "difficulty": "Easy",

@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**489 problems solved** &nbsp;·&nbsp; 133 Easy &nbsp;·&nbsp; 286 Medium &nbsp;·&nbsp; 70 Hard
+**490 problems solved** &nbsp;·&nbsp; 133 Easy &nbsp;·&nbsp; 287 Medium &nbsp;·&nbsp; 70 Hard
 
 Languages: C++, Java, MySQL
 
 46 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-06 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-07 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-**No active streak**, last solved Dec 3 &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **157** active days
+🔥 **1 day streak** &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **158** active days
 
-![1031 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-06)
+![1036 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-07)
 
-<sub>**1031** submissions in the last 53 weeks, by UTC day. Updated 2026-12-06.</sub>
+<sub>**1036** submissions in the last 53 weeks, by UTC day. Updated 2026-12-07.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (3)
@@ -605,7 +605,7 @@ _Last synced 2026-12-06 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1152 | [Analyze User Website Visit Pattern](sorting/1152-analyze-user-website-visit-pattern) | Medium | [Java](sorting/1152-analyze-user-website-visit-pattern/solution.java) |
 | 2229 | [Check if an Array Is Consecutive](sorting/2229-check-if-an-array-is-consecutive) | Easy | [Java](sorting/2229-check-if-an-array-is-consecutive/solution.java) |
 
-## Stack (21)
+## Stack (22)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -630,6 +630,7 @@ _Last synced 2026-12-06 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1700 | [Number of Students Unable to Eat Lunch](stack/1700-number-of-students-unable-to-eat-lunch) | Easy | [Java](stack/1700-number-of-students-unable-to-eat-lunch/solution.java) |
 | 2390 | [Removing Stars From a String](stack/2390-removing-stars-from-a-string) | Medium | [Java](stack/2390-removing-stars-from-a-string/solution.java) |
 | 2751 | [Robot Collisions](stack/2751-robot-collisions) | Hard | [Java](stack/2751-robot-collisions/solution.java) |
+| 3561 | [Resulting String After Adjacent Removals](stack/3561-resulting-string-after-adjacent-removals) | Medium | [Java](stack/3561-resulting-string-after-adjacent-removals/solution.java) |
 
 ## String (6)
 

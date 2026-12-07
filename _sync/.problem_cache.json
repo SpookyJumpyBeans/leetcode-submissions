@@ -8610,6 +8610,27 @@
       ]
     ]
   },
+  "resulting-string-after-adjacent-removals": {
+    "difficulty": "Medium",
+    "frontend_id": "3561",
+    "paid_only": false,
+    "slug": "resulting-string-after-adjacent-removals",
+    "title": "Resulting String After Adjacent Removals",
+    "topics": [
+      [
+        "String",
+        "string"
+      ],
+      [
+        "Stack",
+        "stack"
+      ],
+      [
+        "Simulation",
+        "simulation"
+      ]
+    ]
+  },
   "reverse-bits": {
     "difficulty": "Easy",
     "frontend_id": "190",
