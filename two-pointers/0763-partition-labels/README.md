@@ -5,6 +5,6 @@
 - **Difficulty:** Medium
 - **Topics:** Hash Table, Two Pointers, String, Greedy
 
-| Language | File | Runtime | Memory | Accepted | Source |
-| --- | --- | --- | --- | --- | --- |
-| Java | [solution.java](solution.java) | - | - | 2026-09-04 | NeetCode |
+| Language | File | Runtime | Memory | Accepted |
+| --- | --- | --- | --- | --- |
+| Java | [solution.java](solution.java) | 5 ms | 42.5 MB | 2026-12-07 |

@@ -11417,6 +11417,43 @@
       }
     ]
   },
+  "minimum-number-of-food-buckets-to-feed-the-hamsters": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "2086",
+      "paid_only": false,
+      "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+      "topics": [
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ],
+        [
+          "Greedy",
+          "greedy"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2211137225,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "46.5 MB",
+        "runtime": "6 ms",
+        "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1796612816,
+        "title": "Minimum Number of Food Buckets to Feed the Hamsters"
+      }
+    ]
+  },
   "minimum-number-of-operations-to-sort-a-binary-tree-by-level": {
     "question": {
       "difficulty": "Medium",
@@ -12993,15 +13030,15 @@
     },
     "submissions": [
       {
-        "id": 0,
+        "id": 2211256529,
         "lang": "java",
-        "lang_name": "java",
-        "memory": "",
-        "runtime": "",
+        "lang_name": "Java",
+        "memory": "42.5 MB",
+        "runtime": "5 ms",
         "slug": "partition-labels",
-        "source": "neetcode",
+        "source": "leetcode",
         "status": "Accepted",
-        "timestamp": 1788566040,
+        "timestamp": 1796624920,
         "title": "Partition Labels"
       }
     ]

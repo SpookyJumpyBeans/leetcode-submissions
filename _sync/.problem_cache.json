@@ -6778,6 +6778,27 @@
       ]
     ]
   },
+  "minimum-number-of-food-buckets-to-feed-the-hamsters": {
+    "difficulty": "Medium",
+    "frontend_id": "2086",
+    "paid_only": false,
+    "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "topics": [
+      [
+        "String",
+        "string"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ],
+      [
+        "Greedy",
+        "greedy"
+      ]
+    ]
+  },
   "minimum-number-of-operations-to-sort-a-binary-tree-by-level": {
     "difficulty": "Medium",
     "frontend_id": "2471",

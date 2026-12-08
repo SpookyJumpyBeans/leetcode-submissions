@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**490 problems solved** &nbsp;·&nbsp; 133 Easy &nbsp;·&nbsp; 287 Medium &nbsp;·&nbsp; 70 Hard
+**491 problems solved** &nbsp;·&nbsp; 133 Easy &nbsp;·&nbsp; 288 Medium &nbsp;·&nbsp; 70 Hard
 
 Languages: C++, Java, MySQL
 
-46 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
+45 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-07 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-08 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **1 day streak** &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **158** active days
+🔥 **2 day streak** (since Dec 6) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **159** active days
 
-![1036 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-07)
+![1044 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-08)
 
-<sub>**1036** submissions in the last 53 weeks, by UTC day. Updated 2026-12-07.</sub>
+<sub>**1044** submissions in the last 53 weeks, by UTC day. Updated 2026-12-08.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (3)
@@ -215,7 +215,7 @@ _Last synced 2026-12-07 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1756 | [Design Most Recently Used Queue](doubly-linked-list/1756-design-most-recently-used-queue) | Medium | [Java](doubly-linked-list/1756-design-most-recently-used-queue/solution.java) |
 | 2296 | [Design a Text Editor](doubly-linked-list/2296-design-a-text-editor) | Hard | [Java](doubly-linked-list/2296-design-a-text-editor/solution.java) |
 
-## Dynamic Programming (72)
+## Dynamic Programming (73)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -280,6 +280,7 @@ _Last synced 2026-12-07 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1871 | [Jump Game VII](dynamic-programming/1871-jump-game-vii) | Medium | [Java](dynamic-programming/1871-jump-game-vii/solution.java) |
 | 1911 | [Maximum Alternating Subsequence Sum](dynamic-programming/1911-maximum-alternating-subsequence-sum) | Medium | [Java](dynamic-programming/1911-maximum-alternating-subsequence-sum/solution.java) |
 | 1928 | [Minimum Cost to Reach Destination in Time](dynamic-programming/1928-minimum-cost-to-reach-destination-in-time) | Hard | [Java](dynamic-programming/1928-minimum-cost-to-reach-destination-in-time/solution.java) |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](dynamic-programming/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | Medium | [Java](dynamic-programming/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.java) |
 | 2140 | [Solving Questions With Brainpower](dynamic-programming/2140-solving-questions-with-brainpower) | Medium | [Java](dynamic-programming/2140-solving-questions-with-brainpower/solution.java) |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](dynamic-programming/2267-check-if-there-is-a-valid-parentheses-string-path) | Hard | [Java](dynamic-programming/2267-check-if-there-is-a-valid-parentheses-string-path/solution.java) |
 | 2369 | [Check if There is a Valid Partition For The Array](dynamic-programming/2369-check-if-there-is-a-valid-partition-for-the-array) | Medium | [Java](dynamic-programming/2369-check-if-there-is-a-valid-partition-for-the-array/solution.java) |
