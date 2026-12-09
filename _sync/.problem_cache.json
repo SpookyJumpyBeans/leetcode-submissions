@@ -3699,6 +3699,23 @@
       ]
     ]
   },
+  "first-matching-character-from-both-ends": {
+    "difficulty": "Easy",
+    "frontend_id": "3884",
+    "paid_only": false,
+    "slug": "first-matching-character-from-both-ends",
+    "title": "First Matching Character From Both Ends",
+    "topics": [
+      [
+        "Two Pointers",
+        "two-pointers"
+      ],
+      [
+        "String",
+        "string"
+      ]
+    ]
+  },
   "first-missing-positive": {
     "difficulty": "Hard",
     "frontend_id": "41",
@@ -6511,6 +6528,23 @@
       ]
     ]
   },
+  "minimum-average-difference": {
+    "difficulty": "Medium",
+    "frontend_id": "2256",
+    "paid_only": false,
+    "slug": "minimum-average-difference",
+    "title": "Minimum Average Difference",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Prefix Sum",
+        "prefix-sum"
+      ]
+    ]
+  },
   "minimum-cost-for-tickets": {
     "difficulty": "Medium",
     "frontend_id": "983",
@@ -7503,6 +7537,27 @@
       [
         "Simulation",
         "simulation"
+      ]
+    ]
+  },
+  "number-of-substrings-containing-all-three-characters": {
+    "difficulty": "Medium",
+    "frontend_id": "1358",
+    "paid_only": false,
+    "slug": "number-of-substrings-containing-all-three-characters",
+    "title": "Number of Substrings Containing All Three Characters",
+    "topics": [
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "String",
+        "string"
+      ],
+      [
+        "Sliding Window",
+        "sliding-window"
       ]
     ]
   },

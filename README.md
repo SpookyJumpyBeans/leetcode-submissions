@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**491 problems solved** &nbsp;·&nbsp; 133 Easy &nbsp;·&nbsp; 288 Medium &nbsp;·&nbsp; 70 Hard
+**494 problems solved** &nbsp;·&nbsp; 134 Easy &nbsp;·&nbsp; 290 Medium &nbsp;·&nbsp; 70 Hard
 
 Languages: C++, Java, MySQL
 
 45 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-08 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-09 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **2 day streak** (since Dec 6) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **159** active days
+🔥 **3 day streak** (since Dec 6) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **160** active days
 
-![1044 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-08)
+![1053 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-09)
 
-<sub>**1044** submissions in the last 53 weeks, by UTC day. Updated 2026-12-08.</sub>
+<sub>**1053** submissions in the last 53 weeks, by UTC day. Updated 2026-12-09.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (3)
@@ -520,7 +520,7 @@ _Last synced 2026-12-08 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3408 | [Design Task Manager](ordered-set/3408-design-task-manager) | Medium | [Java](ordered-set/3408-design-task-manager/solution.java) |
 | 3885 | [Design Event Manager](ordered-set/3885-design-event-manager) | Medium | [Java](ordered-set/3885-design-event-manager/solution.java) |
 
-## Prefix Sum (6)
+## Prefix Sum (7)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -529,6 +529,7 @@ _Last synced 2026-12-08 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 724 | [Find Pivot Index](prefix-sum/0724-find-pivot-index) | Easy | [Java](prefix-sum/0724-find-pivot-index/solution.java) |
 | 1480 | [Running Sum of 1d Array](prefix-sum/1480-running-sum-of-1d-array) | Easy | [Java](prefix-sum/1480-running-sum-of-1d-array/solution.java) |
 | 2219 | [Maximum Sum Score of Array](prefix-sum/2219-maximum-sum-score-of-array) | Medium | [Java](prefix-sum/2219-maximum-sum-score-of-array/solution.java) |
+| 2256 | [Minimum Average Difference](prefix-sum/2256-minimum-average-difference) | Medium | [Java](prefix-sum/2256-minimum-average-difference/solution.java) |
 | 2381 | [Shifting Letters II](prefix-sum/2381-shifting-letters-ii) | Medium | [Java](prefix-sum/2381-shifting-letters-ii/solution.java) |
 
 ## Queue (3)
@@ -580,7 +581,7 @@ _Last synced 2026-12-08 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3360 | [Stone Removal Game](simulation/3360-stone-removal-game) | Easy | [Java](simulation/3360-stone-removal-game/solution.java) |
 | 3498 | [Reverse Degree of a String](simulation/3498-reverse-degree-of-a-string) | Easy | [Java](simulation/3498-reverse-degree-of-a-string/solution.java) |
 
-## Sliding Window (8)
+## Sliding Window (9)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -589,6 +590,7 @@ _Last synced 2026-12-08 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 219 | [Contains Duplicate II](sliding-window/0219-contains-duplicate-ii) | Easy | [C++](sliding-window/0219-contains-duplicate-ii/solution.cpp) |
 | 424 | [Longest Repeating Character Replacement](sliding-window/0424-longest-repeating-character-replacement) | Medium | [Java](sliding-window/0424-longest-repeating-character-replacement/solution.java) |
 | 438 | [Find All Anagrams in a String](sliding-window/0438-find-all-anagrams-in-a-string) | Medium | [C++](sliding-window/0438-find-all-anagrams-in-a-string/solution.cpp) |
+| 1358 | [Number of Substrings Containing All Three Characters](sliding-window/1358-number-of-substrings-containing-all-three-characters) | Medium | [Java](sliding-window/1358-number-of-substrings-containing-all-three-characters/solution.java) |
 | 1423 | [Maximum Points You Can Obtain from Cards](sliding-window/1423-maximum-points-you-can-obtain-from-cards) | Medium | [Java](sliding-window/1423-maximum-points-you-can-obtain-from-cards/solution.java) |
 | 3090 | [Maximum Length Substring With Two Occurrences](sliding-window/3090-maximum-length-substring-with-two-occurrences) | Easy | [Java](sliding-window/3090-maximum-length-substring-with-two-occurrences/solution.java) |
 | 3208 | [Alternating Groups II](sliding-window/3208-alternating-groups-ii) | Medium | [Java](sliding-window/3208-alternating-groups-ii/solution.java) |
@@ -704,7 +706,7 @@ _Last synced 2026-12-08 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2707 | [Extra Characters in a String](trie/2707-extra-characters-in-a-string) | Medium | [C++](trie/2707-extra-characters-in-a-string/solution.cpp) |
 | 3043 | [Find the Length of the Longest Common Prefix](trie/3043-find-the-length-of-the-longest-common-prefix) | Medium | [Java](trie/3043-find-the-length-of-the-longest-common-prefix/solution.java) |
 
-## Two Pointers (24)
+## Two Pointers (25)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -732,6 +734,7 @@ _Last synced 2026-12-08 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 881 | [Boats to Save People](two-pointers/0881-boats-to-save-people) | Medium | [Java](two-pointers/0881-boats-to-save-people/solution.java) |
 | 977 | [Squares of a Sorted Array](two-pointers/0977-squares-of-a-sorted-array) | Easy | [Java](two-pointers/0977-squares-of-a-sorted-array/solution.java) |
 | 1768 | [Merge Strings Alternately](two-pointers/1768-merge-strings-alternately) | Easy | [Java](two-pointers/1768-merge-strings-alternately/solution.java) |
+| 3884 | [First Matching Character From Both Ends](two-pointers/3884-first-matching-character-from-both-ends) | Easy | [Java](two-pointers/3884-first-matching-character-from-both-ends/solution.java) |
 
 ## Union-Find (22)
 

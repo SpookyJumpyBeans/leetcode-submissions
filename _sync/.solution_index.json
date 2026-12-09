@@ -6304,6 +6304,39 @@
       }
     ]
   },
+  "first-matching-character-from-both-ends": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "3884",
+      "paid_only": false,
+      "slug": "first-matching-character-from-both-ends",
+      "title": "First Matching Character From Both Ends",
+      "topics": [
+        [
+          "Two Pointers",
+          "two-pointers"
+        ],
+        [
+          "String",
+          "string"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2212501517,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "42.8 MB",
+        "runtime": "1 ms",
+        "slug": "first-matching-character-from-both-ends",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1796746780,
+        "title": "First Matching Character From Both Ends"
+      }
+    ]
+  },
   "first-missing-positive": {
     "question": {
       "difficulty": "Hard",
@@ -10976,6 +11009,39 @@
       }
     ]
   },
+  "minimum-average-difference": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "2256",
+      "paid_only": false,
+      "slug": "minimum-average-difference",
+      "title": "Minimum Average Difference",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Prefix Sum",
+          "prefix-sum"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2211920695,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "91.2 MB",
+        "runtime": "7 ms",
+        "slug": "minimum-average-difference",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1796697861,
+        "title": "Minimum Average Difference"
+      }
+    ]
+  },
   "minimum-cost-for-tickets": {
     "question": {
       "difficulty": "Medium",
@@ -12650,6 +12716,43 @@
         "status": "Accepted",
         "timestamp": 1794966088,
         "title": "Number of Students Unable to Eat Lunch"
+      }
+    ]
+  },
+  "number-of-substrings-containing-all-three-characters": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "1358",
+      "paid_only": false,
+      "slug": "number-of-substrings-containing-all-three-characters",
+      "title": "Number of Substrings Containing All Three Characters",
+      "topics": [
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Sliding Window",
+          "sliding-window"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2212720218,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "45.3 MB",
+        "runtime": "17 ms",
+        "slug": "number-of-substrings-containing-all-three-characters",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1796773960,
+        "title": "Number of Substrings Containing All Three Characters"
       }
     ]
   },
