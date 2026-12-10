@@ -9427,6 +9427,47 @@
       }
     ]
   },
+  "match-substring-after-replacement": {
+    "question": {
+      "difficulty": "Hard",
+      "frontend_id": "2301",
+      "paid_only": false,
+      "slug": "match-substring-after-replacement",
+      "title": "Match Substring After Replacement",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "String",
+          "string"
+        ],
+        [
+          "String Matching",
+          "string-matching"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2213507406,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "46.2 MB",
+        "runtime": "114 ms",
+        "slug": "match-substring-after-replacement",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1796856893,
+        "title": "Match Substring After Replacement"
+      }
+    ]
+  },
   "matchsticks-to-square": {
     "question": {
       "difficulty": "Medium",

@@ -5595,6 +5595,31 @@
       ]
     ]
   },
+  "match-substring-after-replacement": {
+    "difficulty": "Hard",
+    "frontend_id": "2301",
+    "paid_only": false,
+    "slug": "match-substring-after-replacement",
+    "title": "Match Substring After Replacement",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "String",
+        "string"
+      ],
+      [
+        "String Matching",
+        "string-matching"
+      ]
+    ]
+  },
   "matchsticks-to-square": {
     "difficulty": "Medium",
     "frontend_id": "473",

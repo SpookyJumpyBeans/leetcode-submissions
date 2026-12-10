@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**494 problems solved** &nbsp;·&nbsp; 134 Easy &nbsp;·&nbsp; 290 Medium &nbsp;·&nbsp; 70 Hard
+**495 problems solved** &nbsp;·&nbsp; 134 Easy &nbsp;·&nbsp; 290 Medium &nbsp;·&nbsp; 71 Hard
 
 Languages: C++, Java, MySQL
 
 45 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-09 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-10 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **3 day streak** (since Dec 6) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **160** active days
+🔥 **4 day streak** (since Dec 6) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **161** active days
 
-![1053 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-09)
+![1056 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-10)
 
-<sub>**1053** submissions in the last 53 weeks, by UTC day. Updated 2026-12-09.</sub>
+<sub>**1056** submissions in the last 53 weeks, by UTC day. Updated 2026-12-10.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (3)
@@ -646,12 +646,13 @@ _Last synced 2026-12-09 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2942 | [Find Words Containing Character](string/2942-find-words-containing-character) | Easy | [Java](string/2942-find-words-containing-character/solution.java) |
 | 3019 | [Number of Changing Keys](string/3019-number-of-changing-keys) | Easy | [Java](string/3019-number-of-changing-keys/solution.java) |
 
-## String Matching (2)
+## String Matching (3)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 28 | [Find the Index of the First Occurrence in a String](string-matching/0028-find-the-index-of-the-first-occurrence-in-a-string) | Easy | [Java](string-matching/0028-find-the-index-of-the-first-occurrence-in-a-string/solution.java) |
 | 572 | [Subtree of Another Tree](string-matching/0572-subtree-of-another-tree) | Easy | [Java](string-matching/0572-subtree-of-another-tree/solution.java) |
+| 2301 | [Match Substring After Replacement](string-matching/2301-match-substring-after-replacement) | Hard | [Java](string-matching/2301-match-substring-after-replacement/solution.java) |
 
 ## Tree (35)
 
