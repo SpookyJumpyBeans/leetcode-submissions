@@ -12,16 +12,16 @@ Languages: C++, Java, MySQL
 
 45 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-19 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-20 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-**No active streak**, last solved Dec 17 &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **168** active days
+🔥 **1 day streak** &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **169** active days
 
-![1089 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-19)
+![1075 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-20)
 
-<sub>**1089** submissions in the last 53 weeks, by UTC day. Updated 2026-12-19.</sub>
+<sub>**1075** submissions in the last 53 weeks, by UTC day. Updated 2026-12-20.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (3)
