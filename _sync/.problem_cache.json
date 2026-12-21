@@ -1081,6 +1081,27 @@
       ]
     ]
   },
+  "check-if-string-is-a-prefix-of-array": {
+    "difficulty": "Easy",
+    "frontend_id": "1961",
+    "paid_only": false,
+    "slug": "check-if-string-is-a-prefix-of-array",
+    "title": "Check If String Is a Prefix of Array",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Two Pointers",
+        "two-pointers"
+      ],
+      [
+        "String",
+        "string"
+      ]
+    ]
+  },
   "check-if-string-is-decomposable-into-value-equal-substrings": {
     "difficulty": "Easy",
     "frontend_id": "1933",
@@ -1625,6 +1646,27 @@
       [
         "Binary Tree",
         "binary-tree"
+      ]
+    ]
+  },
+  "count-fertile-pyramids-in-a-land": {
+    "difficulty": "Hard",
+    "frontend_id": "2088",
+    "paid_only": false,
+    "slug": "count-fertile-pyramids-in-a-land",
+    "title": "Count Fertile Pyramids in a Land",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ],
+      [
+        "Matrix",
+        "matrix"
       ]
     ]
   },
@@ -2960,6 +3002,31 @@
       ]
     ]
   },
+  "find-all-groups-of-farmland": {
+    "difficulty": "Medium",
+    "frontend_id": "1992",
+    "paid_only": false,
+    "slug": "find-all-groups-of-farmland",
+    "title": "Find All Groups of Farmland",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Depth-First Search",
+        "depth-first-search"
+      ],
+      [
+        "Breadth-First Search",
+        "breadth-first-search"
+      ],
+      [
+        "Matrix",
+        "matrix"
+      ]
+    ]
+  },
   "find-all-possible-recipes-from-given-supplies": {
     "difficulty": "Medium",
     "frontend_id": "2115",
@@ -4248,6 +4315,27 @@
       ]
     ]
   },
+  "integer-to-roman": {
+    "difficulty": "Medium",
+    "frontend_id": "12",
+    "paid_only": false,
+    "slug": "integer-to-roman",
+    "title": "Integer to Roman",
+    "topics": [
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Math",
+        "math"
+      ],
+      [
+        "String",
+        "string"
+      ]
+    ]
+  },
   "interleaving-string": {
     "difficulty": "Medium",
     "frontend_id": "97",
@@ -4921,6 +5009,23 @@
       ]
     ]
   },
+  "longest-arithmetic-sequence-after-changing-at-most-one-element": {
+    "difficulty": "Medium",
+    "frontend_id": "3872",
+    "paid_only": false,
+    "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Enumeration",
+        "enumeration"
+      ]
+    ]
+  },
   "longest-common-prefix": {
     "difficulty": "Easy",
     "frontend_id": "14",
@@ -5110,6 +5215,23 @@
       [
         "Enumeration",
         "enumeration"
+      ]
+    ]
+  },
+  "longest-non-decreasing-subarray-after-replacing-at-most-one-element": {
+    "difficulty": "Medium",
+    "frontend_id": "3738",
+    "paid_only": false,
+    "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
       ]
     ]
   },
@@ -5703,6 +5825,31 @@
       ]
     ]
   },
+  "max-consecutive-ones-iii": {
+    "difficulty": "Medium",
+    "frontend_id": "1004",
+    "paid_only": false,
+    "slug": "max-consecutive-ones-iii",
+    "title": "Max Consecutive Ones III",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Binary Search",
+        "binary-search"
+      ],
+      [
+        "Sliding Window",
+        "sliding-window"
+      ],
+      [
+        "Prefix Sum",
+        "prefix-sum"
+      ]
+    ]
+  },
   "max-points-on-a-line": {
     "difficulty": "Hard",
     "frontend_id": "149",
@@ -5792,6 +5939,64 @@
       [
         "Dynamic Programming",
         "dynamic-programming"
+      ]
+    ]
+  },
+  "maximum-bitwise-and-after-increment-operations": {
+    "difficulty": "Hard",
+    "frontend_id": "3806",
+    "paid_only": false,
+    "slug": "maximum-bitwise-and-after-increment-operations",
+    "title": "Maximum Bitwise AND After Increment Operations",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Greedy",
+        "greedy"
+      ],
+      [
+        "Bit Manipulation",
+        "bit-manipulation"
+      ],
+      [
+        "Sorting",
+        "sorting"
+      ]
+    ]
+  },
+  "maximum-coins-from-k-consecutive-bags": {
+    "difficulty": "Medium",
+    "frontend_id": "3413",
+    "paid_only": false,
+    "slug": "maximum-coins-from-k-consecutive-bags",
+    "title": "Maximum Coins From K Consecutive Bags",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Binary Search",
+        "binary-search"
+      ],
+      [
+        "Greedy",
+        "greedy"
+      ],
+      [
+        "Sliding Window",
+        "sliding-window"
+      ],
+      [
+        "Sorting",
+        "sorting"
+      ],
+      [
+        "Prefix Sum",
+        "prefix-sum"
       ]
     ]
   },
@@ -6055,6 +6260,31 @@
       [
         "Bitmask",
         "bitmask"
+      ]
+    ]
+  },
+  "maximum-product-of-three-elements-after-one-replacement": {
+    "difficulty": "Medium",
+    "frontend_id": "3732",
+    "paid_only": false,
+    "slug": "maximum-product-of-three-elements-after-one-replacement",
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Math",
+        "math"
+      ],
+      [
+        "Greedy",
+        "greedy"
+      ],
+      [
+        "Sorting",
+        "sorting"
       ]
     ]
   },
@@ -6609,6 +6839,31 @@
       [
         "Shortest Path",
         "shortest-path"
+      ]
+    ]
+  },
+  "minimum-cost-to-divide-array-into-subarrays": {
+    "difficulty": "Hard",
+    "frontend_id": "3500",
+    "paid_only": false,
+    "slug": "minimum-cost-to-divide-array-into-subarrays",
+    "title": "Minimum Cost to Divide Array Into Subarrays",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ],
+      [
+        "Prefix Sum",
+        "prefix-sum"
+      ],
+      [
+        "Li Chao Tree",
+        "li-chao-tree"
       ]
     ]
   },
@@ -8681,6 +8936,40 @@
       ]
     ]
   },
+  "replace-all-digits-with-characters": {
+    "difficulty": "Easy",
+    "frontend_id": "1844",
+    "paid_only": false,
+    "slug": "replace-all-digits-with-characters",
+    "title": "Replace All Digits with Characters",
+    "topics": [
+      [
+        "String",
+        "string"
+      ]
+    ]
+  },
+  "replace-elements-in-an-array": {
+    "difficulty": "Medium",
+    "frontend_id": "2295",
+    "paid_only": false,
+    "slug": "replace-elements-in-an-array",
+    "title": "Replace Elements in an Array",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Simulation",
+        "simulation"
+      ]
+    ]
+  },
   "replace-employee-id-with-the-unique-identifier": {
     "difficulty": "Easy",
     "frontend_id": "1378",
@@ -10330,6 +10619,23 @@
       ]
     ]
   },
+  "subsequence-after-one-replacement": {
+    "difficulty": "Medium",
+    "frontend_id": "3983",
+    "paid_only": false,
+    "slug": "subsequence-after-one-replacement",
+    "title": "Subsequence After One Replacement",
+    "topics": [
+      [
+        "Two Pointers",
+        "two-pointers"
+      ],
+      [
+        "String",
+        "string"
+      ]
+    ]
+  },
   "subsets": {
     "difficulty": "Medium",
     "frontend_id": "78",
@@ -10473,6 +10779,27 @@
       [
         "Enumeration",
         "enumeration"
+      ]
+    ]
+  },
+  "sum-of-subarray-ranges": {
+    "difficulty": "Medium",
+    "frontend_id": "2104",
+    "paid_only": false,
+    "slug": "sum-of-subarray-ranges",
+    "title": "Sum of Subarray Ranges",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Stack",
+        "stack"
+      ],
+      [
+        "Monotonic Stack",
+        "monotonic-stack"
       ]
     ]
   },
