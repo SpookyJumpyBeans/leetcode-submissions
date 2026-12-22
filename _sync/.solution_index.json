@@ -939,6 +939,51 @@
       }
     ]
   },
+  "binary-tree-cameras": {
+    "question": {
+      "difficulty": "Hard",
+      "frontend_id": "968",
+      "paid_only": false,
+      "slug": "binary-tree-cameras",
+      "title": "Binary Tree Cameras",
+      "topics": [
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ],
+        [
+          "Tree",
+          "tree"
+        ],
+        [
+          "Depth-First Search",
+          "depth-first-search"
+        ],
+        [
+          "Binary Tree",
+          "binary-tree"
+        ],
+        [
+          "DP on Trees",
+          "dp-on-trees"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222126063,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "44.1 MB",
+        "runtime": "0 ms",
+        "slug": "binary-tree-cameras",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797882356,
+        "title": "Binary Tree Cameras"
+      }
+    ]
+  },
   "binary-tree-inorder-traversal": {
     "question": {
       "difficulty": "Easy",
@@ -5535,6 +5580,39 @@
       }
     ]
   },
+  "find-first-and-last-position-of-element-in-sorted-array": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "34",
+      "paid_only": false,
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Binary Search",
+          "binary-search"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222151780,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "47.5 MB",
+        "runtime": "0 ms",
+        "slug": "find-first-and-last-position-of-element-in-sorted-array",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797887927,
+        "title": "Find First and Last Position of Element in Sorted Array"
+      }
+    ]
+  },
   "find-if-digit-game-can-be-won": {
     "question": {
       "difficulty": "Easy",
@@ -9815,6 +9893,35 @@
       }
     ]
   },
+  "max-consecutive-ones": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "485",
+      "paid_only": false,
+      "slug": "max-consecutive-ones",
+      "title": "Max Consecutive Ones",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222145107,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "52.1 MB",
+        "runtime": "3 ms",
+        "slug": "max-consecutive-ones",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797886194,
+        "title": "Max Consecutive Ones"
+      }
+    ]
+  },
   "max-consecutive-ones-iii": {
     "question": {
       "difficulty": "Medium",
@@ -10599,15 +10706,15 @@
     },
     "submissions": [
       {
-        "id": 0,
+        "id": 2222160741,
         "lang": "java",
-        "lang_name": "java",
-        "memory": "",
-        "runtime": "",
+        "lang_name": "Java",
+        "memory": "46.6 MB",
+        "runtime": "3 ms",
         "slug": "maximum-product-subarray",
-        "source": "neetcode",
+        "source": "leetcode",
         "status": "Accepted",
-        "timestamp": 1788566040,
+        "timestamp": 1797890465,
         "title": "Maximum Product Subarray"
       }
     ]
@@ -11337,6 +11444,51 @@
       }
     ]
   },
+  "minimize-array-sum-using-divisible-replacements": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "3927",
+      "paid_only": false,
+      "slug": "minimize-array-sum-using-divisible-replacements",
+      "title": "Minimize Array Sum Using Divisible Replacements",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "Math",
+          "math"
+        ],
+        [
+          "Greedy",
+          "greedy"
+        ],
+        [
+          "Number Theory",
+          "number-theory"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2221572481,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "131.4 MB",
+        "runtime": "185 ms",
+        "slug": "minimize-array-sum-using-divisible-replacements",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797829699,
+        "title": "Minimize Array Sum Using Divisible Replacements"
+      }
+    ]
+  },
   "minimize-xor": {
     "question": {
       "difficulty": "Medium",
@@ -11585,6 +11737,30 @@
         "status": "Accepted",
         "timestamp": 1797715034,
         "title": "Minimum Cost to Divide Array Into Subarrays"
+      }
+    ]
+  },
+  "minimum-cost-to-make-all-array-elements-equal": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "4121",
+      "paid_only": false,
+      "slug": "minimum-cost-to-make-all-array-elements-equal",
+      "title": "Minimum Cost to Make All Array Elements Equal",
+      "topics": []
+    },
+    "submissions": [
+      {
+        "id": 2221525295,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "152.5 MB",
+        "runtime": "5 ms",
+        "slug": "minimum-cost-to-make-all-array-elements-equal",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797824257,
+        "title": "Minimum Cost to Make All Array Elements Equal"
       }
     ]
   },
@@ -12361,6 +12537,51 @@
       }
     ]
   },
+  "most-frequent-subtree-sum": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "508",
+      "paid_only": false,
+      "slug": "most-frequent-subtree-sum",
+      "title": "Most Frequent Subtree Sum",
+      "topics": [
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "Tree",
+          "tree"
+        ],
+        [
+          "Depth-First Search",
+          "depth-first-search"
+        ],
+        [
+          "Binary Tree",
+          "binary-tree"
+        ],
+        [
+          "DP on Trees",
+          "dp-on-trees"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222162114,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "47.3 MB",
+        "runtime": "3 ms",
+        "slug": "most-frequent-subtree-sum",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797890901,
+        "title": "Most Frequent Subtree Sum"
+      }
+    ]
+  },
   "move-zeroes": {
     "question": {
       "difficulty": "Easy",
@@ -12701,6 +12922,80 @@
       }
     ]
   },
+  "next-greater-element-i": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "496",
+      "paid_only": false,
+      "slug": "next-greater-element-i",
+      "title": "Next Greater Element I",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "Stack",
+          "stack"
+        ],
+        [
+          "Monotonic Stack",
+          "monotonic-stack"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222154651,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "44.8 MB",
+        "runtime": "4 ms",
+        "slug": "next-greater-element-i",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797888698,
+        "title": "Next Greater Element I"
+      }
+    ]
+  },
+  "next-permutation": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "31",
+      "paid_only": false,
+      "slug": "next-permutation",
+      "title": "Next Permutation",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Two Pointers",
+          "two-pointers"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222134126,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "43.7 MB",
+        "runtime": "1 ms",
+        "slug": "next-permutation",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797883828,
+        "title": "Next Permutation"
+      }
+    ]
+  },
   "non-overlapping-intervals": {
     "question": {
       "difficulty": "Medium",
@@ -12950,6 +13245,43 @@
         "status": "Accepted",
         "timestamp": 1767488336,
         "title": "Number of Islands"
+      }
+    ]
+  },
+  "number-of-islands-ii": {
+    "question": {
+      "difficulty": "Hard",
+      "frontend_id": "305",
+      "paid_only": true,
+      "slug": "number-of-islands-ii",
+      "title": "Number of Islands II",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "Union-Find",
+          "union-find"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2221552523,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "47.8 MB",
+        "runtime": "10 ms",
+        "slug": "number-of-islands-ii",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797827743,
+        "title": "Number of Islands II"
       }
     ]
   },
@@ -16580,6 +16912,39 @@
       }
     ]
   },
+  "single-number-ii": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "137",
+      "paid_only": false,
+      "slug": "single-number-ii",
+      "title": "Single Number II",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Bit Manipulation",
+          "bit-manipulation"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222149411,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "46.5 MB",
+        "runtime": "11 ms",
+        "slug": "single-number-ii",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797887309,
+        "title": "Single Number II"
+      }
+    ]
+  },
   "single-threaded-cpu": {
     "question": {
       "difficulty": "Medium",
@@ -16768,6 +17133,55 @@
         "status": "Accepted",
         "timestamp": 1788744045,
         "title": "Smallest Number in Infinite Set"
+      }
+    ]
+  },
+  "smallest-range-covering-elements-from-k-lists": {
+    "question": {
+      "difficulty": "Hard",
+      "frontend_id": "632",
+      "paid_only": false,
+      "slug": "smallest-range-covering-elements-from-k-lists",
+      "title": "Smallest Range Covering Elements from K Lists",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "Greedy",
+          "greedy"
+        ],
+        [
+          "Sliding Window",
+          "sliding-window"
+        ],
+        [
+          "Sorting",
+          "sorting"
+        ],
+        [
+          "Heap (Priority Queue)",
+          "heap-priority-queue"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222111233,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "85.1 MB",
+        "runtime": "113 ms",
+        "slug": "smallest-range-covering-elements-from-k-lists",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797880047,
+        "title": "Smallest Range Covering Elements from K Lists"
       }
     ]
   },

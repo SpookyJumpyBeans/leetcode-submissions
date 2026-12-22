@@ -528,6 +528,35 @@
       ]
     ]
   },
+  "binary-tree-cameras": {
+    "difficulty": "Hard",
+    "frontend_id": "968",
+    "paid_only": false,
+    "slug": "binary-tree-cameras",
+    "title": "Binary Tree Cameras",
+    "topics": [
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ],
+      [
+        "Tree",
+        "tree"
+      ],
+      [
+        "Depth-First Search",
+        "depth-first-search"
+      ],
+      [
+        "Binary Tree",
+        "binary-tree"
+      ],
+      [
+        "DP on Trees",
+        "dp-on-trees"
+      ]
+    ]
+  },
   "binary-tree-inorder-traversal": {
     "difficulty": "Easy",
     "frontend_id": "94",
@@ -3239,6 +3268,23 @@
       ]
     ]
   },
+  "find-first-and-last-position-of-element-in-sorted-array": {
+    "difficulty": "Medium",
+    "frontend_id": "34",
+    "paid_only": false,
+    "slug": "find-first-and-last-position-of-element-in-sorted-array",
+    "title": "Find First and Last Position of Element in Sorted Array",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Binary Search",
+        "binary-search"
+      ]
+    ]
+  },
   "find-if-digit-game-can-be-won": {
     "difficulty": "Easy",
     "frontend_id": "3232",
@@ -5825,6 +5871,19 @@
       ]
     ]
   },
+  "max-consecutive-ones": {
+    "difficulty": "Easy",
+    "frontend_id": "485",
+    "paid_only": false,
+    "slug": "max-consecutive-ones",
+    "title": "Max Consecutive Ones",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ]
+    ]
+  },
   "max-consecutive-ones-iii": {
     "difficulty": "Medium",
     "frontend_id": "1004",
@@ -6728,6 +6787,35 @@
       ]
     ]
   },
+  "minimize-array-sum-using-divisible-replacements": {
+    "difficulty": "Medium",
+    "frontend_id": "3927",
+    "paid_only": false,
+    "slug": "minimize-array-sum-using-divisible-replacements",
+    "title": "Minimize Array Sum Using Divisible Replacements",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Math",
+        "math"
+      ],
+      [
+        "Greedy",
+        "greedy"
+      ],
+      [
+        "Number Theory",
+        "number-theory"
+      ]
+    ]
+  },
   "minimize-xor": {
     "difficulty": "Medium",
     "frontend_id": "2429",
@@ -6866,6 +6954,14 @@
         "li-chao-tree"
       ]
     ]
+  },
+  "minimum-cost-to-make-all-array-elements-equal": {
+    "difficulty": "Medium",
+    "frontend_id": "4121",
+    "paid_only": false,
+    "slug": "minimum-cost-to-make-all-array-elements-equal",
+    "title": "Minimum Cost to Make All Array Elements Equal",
+    "topics": []
   },
   "minimum-cost-to-make-at-least-one-valid-path-in-a-grid": {
     "difficulty": "Hard",
@@ -7342,6 +7438,35 @@
       ]
     ]
   },
+  "most-frequent-subtree-sum": {
+    "difficulty": "Medium",
+    "frontend_id": "508",
+    "paid_only": false,
+    "slug": "most-frequent-subtree-sum",
+    "title": "Most Frequent Subtree Sum",
+    "topics": [
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Tree",
+        "tree"
+      ],
+      [
+        "Depth-First Search",
+        "depth-first-search"
+      ],
+      [
+        "Binary Tree",
+        "binary-tree"
+      ],
+      [
+        "DP on Trees",
+        "dp-on-trees"
+      ]
+    ]
+  },
   "move-zeroes": {
     "difficulty": "Easy",
     "frontend_id": "283",
@@ -7543,6 +7668,48 @@
       ]
     ]
   },
+  "next-greater-element-i": {
+    "difficulty": "Easy",
+    "frontend_id": "496",
+    "paid_only": false,
+    "slug": "next-greater-element-i",
+    "title": "Next Greater Element I",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Stack",
+        "stack"
+      ],
+      [
+        "Monotonic Stack",
+        "monotonic-stack"
+      ]
+    ]
+  },
+  "next-permutation": {
+    "difficulty": "Medium",
+    "frontend_id": "31",
+    "paid_only": false,
+    "slug": "next-permutation",
+    "title": "Next Permutation",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Two Pointers",
+        "two-pointers"
+      ]
+    ]
+  },
   "non-overlapping-intervals": {
     "difficulty": "Medium",
     "frontend_id": "435",
@@ -7683,6 +7850,27 @@
       [
         "Matrix",
         "matrix"
+      ]
+    ]
+  },
+  "number-of-islands-ii": {
+    "difficulty": "Hard",
+    "frontend_id": "305",
+    "paid_only": true,
+    "slug": "number-of-islands-ii",
+    "title": "Number of Islands II",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Union-Find",
+        "union-find"
       ]
     ]
   },
@@ -9771,6 +9959,23 @@
       ]
     ]
   },
+  "single-number-ii": {
+    "difficulty": "Medium",
+    "frontend_id": "137",
+    "paid_only": false,
+    "slug": "single-number-ii",
+    "title": "Single Number II",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Bit Manipulation",
+        "bit-manipulation"
+      ]
+    ]
+  },
   "single-threaded-cpu": {
     "difficulty": "Medium",
     "frontend_id": "1834",
@@ -9881,6 +10086,39 @@
       [
         "Ordered Set",
         "ordered-set"
+      ]
+    ]
+  },
+  "smallest-range-covering-elements-from-k-lists": {
+    "difficulty": "Hard",
+    "frontend_id": "632",
+    "paid_only": false,
+    "slug": "smallest-range-covering-elements-from-k-lists",
+    "title": "Smallest Range Covering Elements from K Lists",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Greedy",
+        "greedy"
+      ],
+      [
+        "Sliding Window",
+        "sliding-window"
+      ],
+      [
+        "Sorting",
+        "sorting"
+      ],
+      [
+        "Heap (Priority Queue)",
+        "heap-priority-queue"
       ]
     ]
   },

@@ -6,29 +6,30 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**510 problems solved** &nbsp;·&nbsp; 136 Easy &nbsp;·&nbsp; 300 Medium &nbsp;·&nbsp; 74 Hard
+**521 problems solved** &nbsp;·&nbsp; 138 Easy &nbsp;·&nbsp; 306 Medium &nbsp;·&nbsp; 77 Hard
 
 Languages: C++, Java, MySQL
 
-44 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
+43 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-22 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **2 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **170** active days
+🔥 **3 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **171** active days
 
-![1082 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-21)
+![1112 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-22)
 
-<sub>**1082** submissions in the last 53 weeks, by UTC day. Updated 2026-12-21.</sub>
+<sub>**1112** submissions in the last 53 weeks, by UTC day. Updated 2026-12-22.</sub>
 <!-- leetcode-streak:end -->
 
-## Array (3)
+## Array (4)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 57 | [Insert Interval](array/0057-insert-interval) | Medium | [Java](array/0057-insert-interval/solution.java) |
+| 485 | [Max Consecutive Ones](array/0485-max-consecutive-ones) | Easy | [Java](array/0485-max-consecutive-ones/solution.java) |
 | 674 | [Longest Continuous Increasing Subsequence](array/0674-longest-continuous-increasing-subsequence) | Easy | [Java](array/0674-longest-continuous-increasing-subsequence/solution.java) |
 | 2798 | [Number of Employees Who Met the Target](array/2798-number-of-employees-who-met-the-target) | Easy | [Java](array/2798-number-of-employees-who-met-the-target/solution.java) |
 
@@ -60,12 +61,13 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1157 | [Online Majority Element In Subarray](binary-indexed-tree/1157-online-majority-element-in-subarray) | Hard | [Java](binary-indexed-tree/1157-online-majority-element-in-subarray/solution.java) |
 | 2286 | [Booking Concert Tickets in Groups](binary-indexed-tree/2286-booking-concert-tickets-in-groups) | Hard | [Java](binary-indexed-tree/2286-booking-concert-tickets-in-groups/solution.java) |
 
-## Binary Search (18)
+## Binary Search (19)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 4 | [Median of Two Sorted Arrays](binary-search/0004-median-of-two-sorted-arrays) | Hard | [Java](binary-search/0004-median-of-two-sorted-arrays/solution.java) |
 | 33 | [Search in Rotated Sorted Array](binary-search/0033-search-in-rotated-sorted-array) | Medium | [Java](binary-search/0033-search-in-rotated-sorted-array/solution.java) |
+| 34 | [Find First and Last Position of Element in Sorted Array](binary-search/0034-find-first-and-last-position-of-element-in-sorted-array) | Medium | [Java](binary-search/0034-find-first-and-last-position-of-element-in-sorted-array/solution.java) |
 | 35 | [Search Insert Position](binary-search/0035-search-insert-position) | Easy | [Java](binary-search/0035-search-insert-position/solution.java) |
 | 69 | [Sqrt(x)](binary-search/0069-sqrtx) | Easy | [Java](binary-search/0069-sqrtx/solution.java) |
 | 74 | [Search a 2D Matrix](binary-search/0074-search-a-2d-matrix) | Medium | [Java](binary-search/0074-search-a-2d-matrix/solution.java) |
@@ -83,12 +85,13 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2089 | [Find Target Indices After Sorting Array](binary-search/2089-find-target-indices-after-sorting-array) | Easy | [Java](binary-search/2089-find-target-indices-after-sorting-array/solution.java) |
 | 3413 | [Maximum Coins From K Consecutive Bags](binary-search/3413-maximum-coins-from-k-consecutive-bags) | Medium | [Java](binary-search/3413-maximum-coins-from-k-consecutive-bags/solution.java) |
 
-## Bit Manipulation (14)
+## Bit Manipulation (15)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 67 | [Add Binary](bit-manipulation/0067-add-binary) | Easy | [Java](bit-manipulation/0067-add-binary/solution.java) |
 | 136 | [Single Number](bit-manipulation/0136-single-number) | Easy | [Java](bit-manipulation/0136-single-number/solution.java) |
+| 137 | [Single Number II](bit-manipulation/0137-single-number-ii) | Medium | [Java](bit-manipulation/0137-single-number-ii/solution.java) |
 | 201 | [Bitwise AND of Numbers Range](bit-manipulation/0201-bitwise-and-of-numbers-range) | Medium | [Java](bit-manipulation/0201-bitwise-and-of-numbers-range/solution.java) |
 | 371 | [Sum of Two Integers](bit-manipulation/0371-sum-of-two-integers) | Medium | [Java](bit-manipulation/0371-sum-of-two-integers/solution.java) |
 | 645 | [Set Mismatch](bit-manipulation/0645-set-mismatch) | Easy | [Java](bit-manipulation/0645-set-mismatch/solution.java) |
@@ -218,7 +221,7 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1756 | [Design Most Recently Used Queue](doubly-linked-list/1756-design-most-recently-used-queue) | Medium | [Java](doubly-linked-list/1756-design-most-recently-used-queue/solution.java) |
 | 2296 | [Design a Text Editor](doubly-linked-list/2296-design-a-text-editor) | Hard | [Java](doubly-linked-list/2296-design-a-text-editor/solution.java) |
 
-## Dynamic Programming (76)
+## Dynamic Programming (77)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -273,6 +276,7 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 799 | [Champagne Tower](dynamic-programming/0799-champagne-tower) | Medium | [Java](dynamic-programming/0799-champagne-tower/solution.java) |
 | 845 | [Longest Mountain in Array](dynamic-programming/0845-longest-mountain-in-array) | Medium | [Java](dynamic-programming/0845-longest-mountain-in-array/solution.java) |
 | 940 | [Distinct Subsequences II](dynamic-programming/0940-distinct-subsequences-ii) | Hard | [Java](dynamic-programming/0940-distinct-subsequences-ii/solution.java) |
+| 968 | [Binary Tree Cameras](dynamic-programming/0968-binary-tree-cameras) | Hard | [Java](dynamic-programming/0968-binary-tree-cameras/solution.java) |
 | 978 | [Longest Turbulent Subarray](dynamic-programming/0978-longest-turbulent-subarray) | Medium | [Java](dynamic-programming/0978-longest-turbulent-subarray/solution.java) |
 | 983 | [Minimum Cost For Tickets](dynamic-programming/0983-minimum-cost-for-tickets) | Medium | [Java](dynamic-programming/0983-minimum-cost-for-tickets/solution.java) |
 | 1049 | [Last Stone Weight II](dynamic-programming/1049-last-stone-weight-ii) | Medium | [Java](dynamic-programming/1049-last-stone-weight-ii/solution.java) |
@@ -390,7 +394,7 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3471 | [Find the Largest Almost Missing Integer](hash-table/3471-find-the-largest-almost-missing-integer) | Easy | [C++](hash-table/3471-find-the-largest-almost-missing-integer/solution.cpp) |
 | 3718 | [Smallest Missing Multiple of K](hash-table/3718-smallest-missing-multiple-of-k) | Easy | [Java](hash-table/3718-smallest-missing-multiple-of-k/solution.java) |
 
-## Heap (Priority Queue) (18)
+## Heap (Priority Queue) (19)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -400,6 +404,7 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 378 | [Kth Smallest Element in a Sorted Matrix](heap-priority-queue/0378-kth-smallest-element-in-a-sorted-matrix) | Medium | [Java](heap-priority-queue/0378-kth-smallest-element-in-a-sorted-matrix/solution.java) |
 | 502 | [IPO](heap-priority-queue/0502-ipo) | Hard | [Java](heap-priority-queue/0502-ipo/solution.java) |
 | 621 | [Task Scheduler](heap-priority-queue/0621-task-scheduler) | Medium | [Java](heap-priority-queue/0621-task-scheduler/solution.java) |
+| 632 | [Smallest Range Covering Elements from K Lists](heap-priority-queue/0632-smallest-range-covering-elements-from-k-lists) | Hard | [Java](heap-priority-queue/0632-smallest-range-covering-elements-from-k-lists/solution.java) |
 | 658 | [Find K Closest Elements](heap-priority-queue/0658-find-k-closest-elements) | Medium | [C++](heap-priority-queue/0658-find-k-closest-elements/solution.cpp) |
 | 767 | [Reorganize String](heap-priority-queue/0767-reorganize-string) | Medium | [C++](heap-priority-queue/0767-reorganize-string/solution.cpp) [Java](heap-priority-queue/0767-reorganize-string/solution.java) |
 | 1046 | [Last Stone Weight](heap-priority-queue/1046-last-stone-weight) | Easy | [Java](heap-priority-queue/1046-last-stone-weight/solution.java) |
@@ -495,6 +500,12 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 23 | [Merge k Sorted Lists](merge-sort/0023-merge-k-sorted-lists) | Hard | [Java](merge-sort/0023-merge-k-sorted-lists/solution.java) |
 | 912 | [Sort an Array](merge-sort/0912-sort-an-array) | Medium | [C++](merge-sort/0912-sort-an-array/solution.cpp) |
 
+## Miscellaneous (1)
+
+| # | Problem | Difficulty | Solutions |
+| --- | --- | --- | --- |
+| 4121 | [Minimum Cost to Make All Array Elements Equal](miscellaneous/4121-minimum-cost-to-make-all-array-elements-equal) | Medium | [Java](miscellaneous/4121-minimum-cost-to-make-all-array-elements-equal/solution.java) |
+
 ## Monotonic Queue (2)
 
 | # | Problem | Difficulty | Solutions |
@@ -502,24 +513,26 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 239 | [Sliding Window Maximum](monotonic-queue/0239-sliding-window-maximum) | Hard | [Java](monotonic-queue/0239-sliding-window-maximum/solution.java) |
 | 918 | [Maximum Sum Circular Subarray](monotonic-queue/0918-maximum-sum-circular-subarray) | Medium | [Java](monotonic-queue/0918-maximum-sum-circular-subarray/solution.java) |
 
-## Monotonic Stack (7)
+## Monotonic Stack (8)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 42 | [Trapping Rain Water](monotonic-stack/0042-trapping-rain-water) | Hard | [Java](monotonic-stack/0042-trapping-rain-water/solution.java) |
 | 84 | [Largest Rectangle in Histogram](monotonic-stack/0084-largest-rectangle-in-histogram) | Hard | [Java](monotonic-stack/0084-largest-rectangle-in-histogram/solution.java) |
+| 496 | [Next Greater Element I](monotonic-stack/0496-next-greater-element-i) | Easy | [Java](monotonic-stack/0496-next-greater-element-i/solution.java) |
 | 739 | [Daily Temperatures](monotonic-stack/0739-daily-temperatures) | Medium | [Java](monotonic-stack/0739-daily-temperatures/solution.java) |
 | 853 | [Car Fleet](monotonic-stack/0853-car-fleet) | Medium | [Java](monotonic-stack/0853-car-fleet/solution.java) |
 | 901 | [Online Stock Span](monotonic-stack/0901-online-stock-span) | Medium | [Java](monotonic-stack/0901-online-stock-span/solution.java) |
 | 1762 | [Buildings With an Ocean View](monotonic-stack/1762-buildings-with-an-ocean-view) | Medium | [Java](monotonic-stack/1762-buildings-with-an-ocean-view/solution.java) |
 | 2104 | [Sum of Subarray Ranges](monotonic-stack/2104-sum-of-subarray-ranges) | Medium | [Java](monotonic-stack/2104-sum-of-subarray-ranges/solution.java) |
 
-## Number Theory (2)
+## Number Theory (3)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 258 | [Add Digits](number-theory/0258-add-digits) | Easy | [Java](number-theory/0258-add-digits/solution.java) |
 | 2807 | [Insert Greatest Common Divisors in Linked List](number-theory/2807-insert-greatest-common-divisors-in-linked-list) | Medium | [Java](number-theory/2807-insert-greatest-common-divisors-in-linked-list/solution.java) |
+| 3927 | [Minimize Array Sum Using Divisible Replacements](number-theory/3927-minimize-array-sum-using-divisible-replacements) | Medium | [Java](number-theory/3927-minimize-array-sum-using-divisible-replacements/solution.java) |
 
 ## Ordered Set (5)
 
@@ -667,7 +680,7 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 572 | [Subtree of Another Tree](string-matching/0572-subtree-of-another-tree) | Easy | [Java](string-matching/0572-subtree-of-another-tree/solution.java) |
 | 2301 | [Match Substring After Replacement](string-matching/2301-match-substring-after-replacement) | Hard | [Java](string-matching/2301-match-substring-after-replacement/solution.java) |
 
-## Tree (35)
+## Tree (36)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -689,6 +702,7 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 297 | [Serialize and Deserialize Binary Tree](tree/0297-serialize-and-deserialize-binary-tree) | Hard | [Java](tree/0297-serialize-and-deserialize-binary-tree/solution.java) |
 | 427 | [Construct Quad Tree](tree/0427-construct-quad-tree) | Medium | [Java](tree/0427-construct-quad-tree/solution.java) |
 | 450 | [Delete Node in a BST](tree/0450-delete-node-in-a-bst) | Medium | [Java](tree/0450-delete-node-in-a-bst/solution.java) |
+| 508 | [Most Frequent Subtree Sum](tree/0508-most-frequent-subtree-sum) | Medium | [Java](tree/0508-most-frequent-subtree-sum/solution.java) |
 | 513 | [Find Bottom Left Tree Value](tree/0513-find-bottom-left-tree-value) | Medium | [Java](tree/0513-find-bottom-left-tree-value/solution.java) |
 | 543 | [Diameter of Binary Tree](tree/0543-diameter-of-binary-tree) | Easy | [Java](tree/0543-diameter-of-binary-tree/solution.java) |
 | 701 | [Insert into a Binary Search Tree](tree/0701-insert-into-a-binary-search-tree) | Medium | [C++](tree/0701-insert-into-a-binary-search-tree/solution.cpp) |
@@ -720,7 +734,7 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2707 | [Extra Characters in a String](trie/2707-extra-characters-in-a-string) | Medium | [C++](trie/2707-extra-characters-in-a-string/solution.cpp) |
 | 3043 | [Find the Length of the Longest Common Prefix](trie/3043-find-the-length-of-the-longest-common-prefix) | Medium | [Java](trie/3043-find-the-length-of-the-longest-common-prefix/solution.java) |
 
-## Two Pointers (27)
+## Two Pointers (28)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -730,6 +744,7 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 18 | [4Sum](two-pointers/0018-4sum) | Medium | [C++](two-pointers/0018-4sum/solution.cpp) |
 | 26 | [Remove Duplicates from Sorted Array](two-pointers/0026-remove-duplicates-from-sorted-array) | Easy | [Java](two-pointers/0026-remove-duplicates-from-sorted-array/solution.java) |
 | 27 | [Remove Element](two-pointers/0027-remove-element) | Easy | [Java](two-pointers/0027-remove-element/solution.java) |
+| 31 | [Next Permutation](two-pointers/0031-next-permutation) | Medium | [Java](two-pointers/0031-next-permutation/solution.java) |
 | 75 | [Sort Colors](two-pointers/0075-sort-colors) | Medium | [C++](two-pointers/0075-sort-colors/solution.cpp) |
 | 80 | [Remove Duplicates from Sorted Array II](two-pointers/0080-remove-duplicates-from-sorted-array-ii) | Medium | [Java](two-pointers/0080-remove-duplicates-from-sorted-array-ii/solution.java) |
 | 88 | [Merge Sorted Array](two-pointers/0088-merge-sorted-array) | Easy | [Java](two-pointers/0088-merge-sorted-array/solution.java) |
@@ -752,13 +767,14 @@ _Last synced 2026-12-21 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3884 | [First Matching Character From Both Ends](two-pointers/3884-first-matching-character-from-both-ends) | Easy | [Java](two-pointers/3884-first-matching-character-from-both-ends/solution.java) |
 | 3983 | [Subsequence After One Replacement](two-pointers/3983-subsequence-after-one-replacement) | Medium | [Java](two-pointers/3983-subsequence-after-one-replacement/solution.java) |
 
-## Union-Find (22)
+## Union-Find (23)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 128 | [Longest Consecutive Sequence](union-find/0128-longest-consecutive-sequence) | Medium | [Java](union-find/0128-longest-consecutive-sequence/solution.java) |
 | 130 | [Surrounded Regions](union-find/0130-surrounded-regions) | Medium | [Java](union-find/0130-surrounded-regions/solution.java) |
 | 200 | [Number of Islands](union-find/0200-number-of-islands) | Medium | [Java](union-find/0200-number-of-islands/solution.java) |
+| 305 | [Number of Islands II](union-find/0305-number-of-islands-ii) | Hard | [Java](union-find/0305-number-of-islands-ii/solution.java) |
 | 399 | [Evaluate Division](union-find/0399-evaluate-division) | Medium | [Java](union-find/0399-evaluate-division/solution.java) |
 | 547 | [Number of Provinces](union-find/0547-number-of-provinces) | Medium | [Java](union-find/0547-number-of-provinces/solution.java) |
 | 684 | [Redundant Connection](union-find/0684-redundant-connection) | Medium | [Java](union-find/0684-redundant-connection/solution.java) |
