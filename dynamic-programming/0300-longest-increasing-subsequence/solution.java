@@ -1,31 +1,34 @@
 // 300. Longest Increasing Subsequence
 // https://leetcode.com/problems/longest-increasing-subsequence/
-// Medium | java | Accepted on NeetCode 2026-09-04
+// Medium | Java | Accepted 2026-12-22
+// Runtime 66 ms | Memory 45.9 MB
 
 class Solution {
-    int[] num;
-    int[] valid;
-    int maxx = 0;
+    int[] dp;
     public int lengthOfLIS(int[] nums) {
-        num = nums;
-        valid = new int[nums.length];
-        for(int i = 0; i<nums.length; i++)
-        {
-            maxx=Math.max(maxx,recurse(i));
-        }
-        return maxx;
+        dp = new int[nums.length];
+        Arrays.fill(dp, -1);
+        return recurse(nums, 0, Integer.MIN_VALUE);
     }
 
-    public int recurse(int curr)
+    public int recurse(int[] nums, int ind, int prev)
     {
-        int max = 1;
-        for(int i = curr+1; i<num.length; i++)
+        if(ind>=nums.length)
         {
-            if(num[curr]<num[i])
+            return 0;
+        }
+        if(dp[ind]!=-1)
+        {
+            return dp[ind];
+        }
+        int max = 0;
+        for(int i = ind; i<nums.length; i++)
+        {
+            if(nums[i]>prev)
             {
-            max = Math.max(1 + recurse(i), max);
+                max = Math.max(max, 1 + recurse(nums, i+1, nums[i]));
             }
         }
-        return max;
+        return dp[ind] = max;
     }
 }

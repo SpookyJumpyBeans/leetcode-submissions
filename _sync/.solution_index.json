@@ -717,6 +717,51 @@
       }
     ]
   },
+  "beautiful-arrangement": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "526",
+      "paid_only": false,
+      "slug": "beautiful-arrangement",
+      "title": "Beautiful Arrangement",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ],
+        [
+          "Backtracking",
+          "backtracking"
+        ],
+        [
+          "Bit Manipulation",
+          "bit-manipulation"
+        ],
+        [
+          "Bitmask",
+          "bitmask"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222890767,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "41.6 MB",
+        "runtime": "47 ms",
+        "slug": "beautiful-arrangement",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797972776,
+        "title": "Beautiful Arrangement"
+      }
+    ]
+  },
   "best-time-to-buy-and-sell-stock": {
     "question": {
       "difficulty": "Easy",
@@ -1664,6 +1709,18 @@
         "source": "neetcode",
         "status": "Accepted",
         "timestamp": 1788566040,
+        "title": "Capacity To Ship Packages Within D Days"
+      },
+      {
+        "id": 2222929430,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "49.9 MB",
+        "runtime": "11 ms",
+        "slug": "capacity-to-ship-packages-within-d-days",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797984826,
         "title": "Capacity To Ship Packages Within D Days"
       }
     ]
@@ -3620,6 +3677,35 @@
         "status": "Accepted",
         "timestamp": 1663455216,
         "title": "Decode XORed Array"
+      }
+    ]
+  },
+  "delete-duplicate-emails": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "196",
+      "paid_only": false,
+      "slug": "delete-duplicate-emails",
+      "title": "Delete Duplicate Emails",
+      "topics": [
+        [
+          "Database",
+          "database"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222899022,
+        "lang": "mysql",
+        "lang_name": "MySQL",
+        "memory": "0B",
+        "runtime": "819 ms",
+        "slug": "delete-duplicate-emails",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797974821,
+        "title": "Delete Duplicate Emails"
       }
     ]
   },
@@ -8880,15 +8966,15 @@
     },
     "submissions": [
       {
-        "id": 0,
+        "id": 2222903861,
         "lang": "java",
-        "lang_name": "java",
-        "memory": "",
-        "runtime": "",
+        "lang_name": "Java",
+        "memory": "45.9 MB",
+        "runtime": "66 ms",
         "slug": "longest-increasing-subsequence",
-        "source": "neetcode",
+        "source": "leetcode",
         "status": "Accepted",
-        "timestamp": 1788566040,
+        "timestamp": 1797976184,
         "title": "Longest Increasing Subsequence"
       }
     ]
@@ -10119,6 +10205,39 @@
       }
     ]
   },
+  "maximum-binary-tree-ii": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "998",
+      "paid_only": false,
+      "slug": "maximum-binary-tree-ii",
+      "title": "Maximum Binary Tree II",
+      "topics": [
+        [
+          "Tree",
+          "tree"
+        ],
+        [
+          "Binary Tree",
+          "binary-tree"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222912028,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "43 MB",
+        "runtime": "0 ms",
+        "slug": "maximum-binary-tree-ii",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797978655,
+        "title": "Maximum Binary Tree II"
+      }
+    ]
+  },
   "maximum-bitwise-and-after-increment-operations": {
     "question": {
       "difficulty": "Hard",
@@ -10804,6 +10923,55 @@
         "status": "Accepted",
         "timestamp": 1768255154,
         "title": "Maximum Subarray"
+      }
+    ]
+  },
+  "maximum-sum-bst-in-binary-tree": {
+    "question": {
+      "difficulty": "Hard",
+      "frontend_id": "1373",
+      "paid_only": false,
+      "slug": "maximum-sum-bst-in-binary-tree",
+      "title": "Maximum Sum BST in Binary Tree",
+      "topics": [
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ],
+        [
+          "Tree",
+          "tree"
+        ],
+        [
+          "Depth-First Search",
+          "depth-first-search"
+        ],
+        [
+          "Binary Search Tree",
+          "binary-search-tree"
+        ],
+        [
+          "Binary Tree",
+          "binary-tree"
+        ],
+        [
+          "DP on Trees",
+          "dp-on-trees"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222937431,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "62.8 MB",
+        "runtime": "8 ms",
+        "slug": "maximum-sum-bst-in-binary-tree",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797987365,
+        "title": "Maximum Sum BST in Binary Tree"
       }
     ]
   },
@@ -13796,6 +13964,35 @@
       }
     ]
   },
+  "palindrome-number": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "9",
+      "paid_only": false,
+      "slug": "palindrome-number",
+      "title": "Palindrome Number",
+      "topics": [
+        [
+          "Math",
+          "math"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222901009,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "45.7 MB",
+        "runtime": "16 ms",
+        "slug": "palindrome-number",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797975370,
+        "title": "Palindrome Number"
+      }
+    ]
+  },
   "palindrome-partitioning": {
     "question": {
       "difficulty": "Medium",
@@ -14457,15 +14654,15 @@
     },
     "submissions": [
       {
-        "id": 0,
+        "id": 2222896506,
         "lang": "java",
-        "lang_name": "java",
-        "memory": "",
-        "runtime": "",
+        "lang_name": "Java",
+        "memory": "47.8 MB",
+        "runtime": "1 ms",
         "slug": "powx-n",
-        "source": "neetcode",
+        "source": "leetcode",
         "status": "Accepted",
-        "timestamp": 1788566040,
+        "timestamp": 1797974192,
         "title": "Pow(x, n)"
       }
     ]
@@ -15021,6 +15218,47 @@
         "status": "Accepted",
         "timestamp": 1788566040,
         "title": "Regular Expression Matching"
+      }
+    ]
+  },
+  "remove-duplicate-letters": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "316",
+      "paid_only": false,
+      "slug": "remove-duplicate-letters",
+      "title": "Remove Duplicate Letters",
+      "topics": [
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Stack",
+          "stack"
+        ],
+        [
+          "Greedy",
+          "greedy"
+        ],
+        [
+          "Monotonic Stack",
+          "monotonic-stack"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222917797,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "44.2 MB",
+        "runtime": "5 ms",
+        "slug": "remove-duplicate-letters",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797980632,
+        "title": "Remove Duplicate Letters"
       }
     ]
   },
@@ -16942,6 +17180,39 @@
         "status": "Accepted",
         "timestamp": 1797887309,
         "title": "Single Number II"
+      }
+    ]
+  },
+  "single-number-iii": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "260",
+      "paid_only": false,
+      "slug": "single-number-iii",
+      "title": "Single Number III",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Bit Manipulation",
+          "bit-manipulation"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222927552,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "47.8 MB",
+        "runtime": "4 ms",
+        "slug": "single-number-iii",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797984236,
+        "title": "Single Number III"
       }
     ]
   },
@@ -19931,6 +20202,39 @@
         "status": "Accepted",
         "timestamp": 1788566040,
         "title": "Verifying an Alien Dictionary"
+      }
+    ]
+  },
+  "water-bottles": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "1518",
+      "paid_only": false,
+      "slug": "water-bottles",
+      "title": "Water Bottles",
+      "topics": [
+        [
+          "Math",
+          "math"
+        ],
+        [
+          "Simulation",
+          "simulation"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2222888675,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "41.9 MB",
+        "runtime": "0 ms",
+        "slug": "water-bottles",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1797972289,
+        "title": "Water Bottles"
       }
     ]
   },

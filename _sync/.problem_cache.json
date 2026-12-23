@@ -410,6 +410,35 @@
       ]
     ]
   },
+  "beautiful-arrangement": {
+    "difficulty": "Medium",
+    "frontend_id": "526",
+    "paid_only": false,
+    "slug": "beautiful-arrangement",
+    "title": "Beautiful Arrangement",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ],
+      [
+        "Backtracking",
+        "backtracking"
+      ],
+      [
+        "Bit Manipulation",
+        "bit-manipulation"
+      ],
+      [
+        "Bitmask",
+        "bitmask"
+      ]
+    ]
+  },
   "best-time-to-buy-and-sell-stock": {
     "difficulty": "Easy",
     "frontend_id": "121",
@@ -2066,6 +2095,19 @@
       [
         "Bit Manipulation",
         "bit-manipulation"
+      ]
+    ]
+  },
+  "delete-duplicate-emails": {
+    "difficulty": "Easy",
+    "frontend_id": "196",
+    "paid_only": false,
+    "slug": "delete-duplicate-emails",
+    "title": "Delete Duplicate Emails",
+    "topics": [
+      [
+        "Database",
+        "database"
       ]
     ]
   },
@@ -6001,6 +6043,23 @@
       ]
     ]
   },
+  "maximum-binary-tree-ii": {
+    "difficulty": "Medium",
+    "frontend_id": "998",
+    "paid_only": false,
+    "slug": "maximum-binary-tree-ii",
+    "title": "Maximum Binary Tree II",
+    "topics": [
+      [
+        "Tree",
+        "tree"
+      ],
+      [
+        "Binary Tree",
+        "binary-tree"
+      ]
+    ]
+  },
   "maximum-bitwise-and-after-increment-operations": {
     "difficulty": "Hard",
     "frontend_id": "3806",
@@ -6407,6 +6466,39 @@
       [
         "Dynamic Programming",
         "dynamic-programming"
+      ]
+    ]
+  },
+  "maximum-sum-bst-in-binary-tree": {
+    "difficulty": "Hard",
+    "frontend_id": "1373",
+    "paid_only": false,
+    "slug": "maximum-sum-bst-in-binary-tree",
+    "title": "Maximum Sum BST in Binary Tree",
+    "topics": [
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ],
+      [
+        "Tree",
+        "tree"
+      ],
+      [
+        "Depth-First Search",
+        "depth-first-search"
+      ],
+      [
+        "Binary Search Tree",
+        "binary-search-tree"
+      ],
+      [
+        "Binary Tree",
+        "binary-tree"
+      ],
+      [
+        "DP on Trees",
+        "dp-on-trees"
       ]
     ]
   },
@@ -8171,6 +8263,19 @@
       ]
     ]
   },
+  "palindrome-number": {
+    "difficulty": "Easy",
+    "frontend_id": "9",
+    "paid_only": false,
+    "slug": "palindrome-number",
+    "title": "Palindrome Number",
+    "topics": [
+      [
+        "Math",
+        "math"
+      ]
+    ]
+  },
   "palindrome-partitioning": {
     "difficulty": "Medium",
     "frontend_id": "131",
@@ -8903,6 +9008,31 @@
       [
         "Recursion",
         "recursion"
+      ]
+    ]
+  },
+  "remove-duplicate-letters": {
+    "difficulty": "Medium",
+    "frontend_id": "316",
+    "paid_only": false,
+    "slug": "remove-duplicate-letters",
+    "title": "Remove Duplicate Letters",
+    "topics": [
+      [
+        "String",
+        "string"
+      ],
+      [
+        "Stack",
+        "stack"
+      ],
+      [
+        "Greedy",
+        "greedy"
+      ],
+      [
+        "Monotonic Stack",
+        "monotonic-stack"
       ]
     ]
   },
@@ -9965,6 +10095,23 @@
     "paid_only": false,
     "slug": "single-number-ii",
     "title": "Single Number II",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Bit Manipulation",
+        "bit-manipulation"
+      ]
+    ]
+  },
+  "single-number-iii": {
+    "difficulty": "Medium",
+    "frontend_id": "260",
+    "paid_only": false,
+    "slug": "single-number-iii",
+    "title": "Single Number III",
     "topics": [
       [
         "Array",
@@ -11826,6 +11973,23 @@
       [
         "String",
         "string"
+      ]
+    ]
+  },
+  "water-bottles": {
+    "difficulty": "Easy",
+    "frontend_id": "1518",
+    "paid_only": false,
+    "slug": "water-bottles",
+    "title": "Water Bottles",
+    "topics": [
+      [
+        "Math",
+        "math"
+      ],
+      [
+        "Simulation",
+        "simulation"
       ]
     ]
   },

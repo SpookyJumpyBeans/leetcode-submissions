@@ -8,3 +8,4 @@
 | Language | File | Runtime | Memory | Accepted | Source |
 | --- | --- | --- | --- | --- | --- |
 | C++ | [solution.cpp](solution.cpp) | - | - | 2026-09-04 | NeetCode |
+| Java | [solution.java](solution.java) | 11 ms | 49.9 MB | 2026-12-23 | LeetCode |
