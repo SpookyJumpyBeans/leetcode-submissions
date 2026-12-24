@@ -903,6 +903,23 @@
       ]
     ]
   },
+  "bulb-switcher": {
+    "difficulty": "Medium",
+    "frontend_id": "319",
+    "paid_only": false,
+    "slug": "bulb-switcher",
+    "title": "Bulb Switcher",
+    "topics": [
+      [
+        "Math",
+        "math"
+      ],
+      [
+        "Brainteaser",
+        "brainteaser"
+      ]
+    ]
+  },
   "burst-balloons": {
     "difficulty": "Hard",
     "frontend_id": "312",
@@ -7121,6 +7138,35 @@
       ]
     ]
   },
+  "minimum-deletions-for-at-most-k-distinct-characters": {
+    "difficulty": "Easy",
+    "frontend_id": "3545",
+    "paid_only": false,
+    "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+    "title": "Minimum Deletions for At Most K Distinct Characters",
+    "topics": [
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "String",
+        "string"
+      ],
+      [
+        "Greedy",
+        "greedy"
+      ],
+      [
+        "Sorting",
+        "sorting"
+      ],
+      [
+        "Counting",
+        "counting"
+      ]
+    ]
+  },
   "minimum-difference-between-largest-and-smallest-value-in-three-moves": {
     "difficulty": "Medium",
     "frontend_id": "1509",
@@ -7916,6 +7962,31 @@
       ]
     ]
   },
+  "number-of-good-pairs": {
+    "difficulty": "Easy",
+    "frontend_id": "1512",
+    "paid_only": false,
+    "slug": "number-of-good-pairs",
+    "title": "Number of Good Pairs",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Math",
+        "math"
+      ],
+      [
+        "Counting",
+        "counting"
+      ]
+    ]
+  },
   "number-of-islands": {
     "difficulty": "Medium",
     "frontend_id": "200",
@@ -8657,6 +8728,27 @@
       [
         "Math",
         "math"
+      ]
+    ]
+  },
+  "power-of-two": {
+    "difficulty": "Easy",
+    "frontend_id": "231",
+    "paid_only": false,
+    "slug": "power-of-two",
+    "title": "Power of Two",
+    "topics": [
+      [
+        "Math",
+        "math"
+      ],
+      [
+        "Bit Manipulation",
+        "bit-manipulation"
+      ],
+      [
+        "Recursion",
+        "recursion"
       ]
     ]
   },
@@ -11471,6 +11563,27 @@
       [
         "Quickselect",
         "quickselect"
+      ]
+    ]
+  },
+  "total-appeal-of-a-string": {
+    "difficulty": "Hard",
+    "frontend_id": "2262",
+    "paid_only": false,
+    "slug": "total-appeal-of-a-string",
+    "title": "Total Appeal of A String",
+    "topics": [
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "String",
+        "string"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
       ]
     ]
   },

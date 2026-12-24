@@ -1544,6 +1544,39 @@
       }
     ]
   },
+  "bulb-switcher": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "319",
+      "paid_only": false,
+      "slug": "bulb-switcher",
+      "title": "Bulb Switcher",
+      "topics": [
+        [
+          "Math",
+          "math"
+        ],
+        [
+          "Brainteaser",
+          "brainteaser"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2223631288,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "41.6 MB",
+        "runtime": "0 ms",
+        "slug": "bulb-switcher",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798074244,
+        "title": "Bulb Switcher"
+      }
+    ]
+  },
   "burst-balloons": {
     "question": {
       "difficulty": "Hard",
@@ -12029,6 +12062,51 @@
       }
     ]
   },
+  "minimum-deletions-for-at-most-k-distinct-characters": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "3545",
+      "paid_only": false,
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "topics": [
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Greedy",
+          "greedy"
+        ],
+        [
+          "Sorting",
+          "sorting"
+        ],
+        [
+          "Counting",
+          "counting"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2223500696,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "43.7 MB",
+        "runtime": "4 ms",
+        "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798047922,
+        "title": "Minimum Deletions for At Most K Distinct Characters"
+      }
+    ]
+  },
   "minimum-difference-between-largest-and-smallest-value-in-three-moves": {
     "question": {
       "difficulty": "Medium",
@@ -13372,6 +13450,47 @@
       }
     ]
   },
+  "number-of-good-pairs": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "1512",
+      "paid_only": false,
+      "slug": "number-of-good-pairs",
+      "title": "Number of Good Pairs",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "Math",
+          "math"
+        ],
+        [
+          "Counting",
+          "counting"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2223602880,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "42.5 MB",
+        "runtime": "1 ms",
+        "slug": "number-of-good-pairs",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798064232,
+        "title": "Number of Good Pairs"
+      }
+    ]
+  },
   "number-of-islands": {
     "question": {
       "difficulty": "Medium",
@@ -14631,6 +14750,43 @@
         "status": "Accepted",
         "timestamp": 1792109779,
         "title": "Plus One Linked List"
+      }
+    ]
+  },
+  "power-of-two": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "231",
+      "paid_only": false,
+      "slug": "power-of-two",
+      "title": "Power of Two",
+      "topics": [
+        [
+          "Math",
+          "math"
+        ],
+        [
+          "Bit Manipulation",
+          "bit-manipulation"
+        ],
+        [
+          "Recursion",
+          "recursion"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2223603651,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "42.3 MB",
+        "runtime": "1 ms",
+        "slug": "power-of-two",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798064486,
+        "title": "Power of Two"
       }
     ]
   },
@@ -17782,6 +17938,18 @@
         "status": "Accepted",
         "timestamp": 1788566040,
         "title": "Sort Colors"
+      },
+      {
+        "id": 2223604074,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "42.9 MB",
+        "runtime": "0 ms",
+        "slug": "sort-colors",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798064627,
+        "title": "Sort Colors"
       }
     ]
   },
@@ -19362,6 +19530,43 @@
         "status": "Accepted",
         "timestamp": 1725574383,
         "title": "Top K Frequent Elements"
+      }
+    ]
+  },
+  "total-appeal-of-a-string": {
+    "question": {
+      "difficulty": "Hard",
+      "frontend_id": "2262",
+      "paid_only": false,
+      "slug": "total-appeal-of-a-string",
+      "title": "Total Appeal of A String",
+      "topics": [
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2223600918,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "46.3 MB",
+        "runtime": "6 ms",
+        "slug": "total-appeal-of-a-string",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798063600,
+        "title": "Total Appeal of A String"
       }
     ]
   },

@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**529 problems solved** &nbsp;·&nbsp; 141 Easy &nbsp;·&nbsp; 310 Medium &nbsp;·&nbsp; 78 Hard
+**534 problems solved** &nbsp;·&nbsp; 144 Easy &nbsp;·&nbsp; 311 Medium &nbsp;·&nbsp; 79 Hard
 
 Languages: C++, Java, MySQL
 
 41 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-23 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-24 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **5 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **173** active days
+🔥 **6 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **174** active days
 
-![1140 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-23)
+![1149 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-24)
 
-<sub>**1140** submissions in the last 53 weeks, by UTC day. Updated 2026-12-23.</sub>
+<sub>**1149** submissions in the last 53 weeks, by UTC day. Updated 2026-12-24.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (4)
@@ -224,7 +224,7 @@ _Last synced 2026-12-23 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1756 | [Design Most Recently Used Queue](doubly-linked-list/1756-design-most-recently-used-queue) | Medium | [Java](doubly-linked-list/1756-design-most-recently-used-queue/solution.java) |
 | 2296 | [Design a Text Editor](doubly-linked-list/2296-design-a-text-editor) | Hard | [Java](doubly-linked-list/2296-design-a-text-editor/solution.java) |
 
-## Dynamic Programming (78)
+## Dynamic Programming (79)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -294,6 +294,7 @@ _Last synced 2026-12-23 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](dynamic-programming/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | Medium | [Java](dynamic-programming/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.java) |
 | 2088 | [Count Fertile Pyramids in a Land](dynamic-programming/2088-count-fertile-pyramids-in-a-land) | Hard | [Java](dynamic-programming/2088-count-fertile-pyramids-in-a-land/solution.java) |
 | 2140 | [Solving Questions With Brainpower](dynamic-programming/2140-solving-questions-with-brainpower) | Medium | [Java](dynamic-programming/2140-solving-questions-with-brainpower/solution.java) |
+| 2262 | [Total Appeal of A String](dynamic-programming/2262-total-appeal-of-a-string) | Hard | [Java](dynamic-programming/2262-total-appeal-of-a-string/solution.java) |
 | 2267 | [ Check if There Is a Valid Parentheses String Path](dynamic-programming/2267-check-if-there-is-a-valid-parentheses-string-path) | Hard | [Java](dynamic-programming/2267-check-if-there-is-a-valid-parentheses-string-path/solution.java) |
 | 2369 | [Check if There is a Valid Partition For The Array](dynamic-programming/2369-check-if-there-is-a-valid-partition-for-the-array) | Medium | [Java](dynamic-programming/2369-check-if-there-is-a-valid-partition-for-the-array/solution.java) |
 | 2472 | [Maximum Number of Non-overlapping Palindrome Substrings](dynamic-programming/2472-maximum-number-of-non-overlapping-palindrome-substrings) | Hard | [Java](dynamic-programming/2472-maximum-number-of-non-overlapping-palindrome-substrings/solution.java) |
@@ -353,7 +354,7 @@ _Last synced 2026-12-23 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2392 | [Build a Matrix With Conditions](graph/2392-build-a-matrix-with-conditions) | Hard | [Java](graph/2392-build-a-matrix-with-conditions/solution.java) |
 | 2924 | [Find Champion II](graph/2924-find-champion-ii) | Medium | [Java](graph/2924-find-champion-ii/solution.java) |
 
-## Greedy (19)
+## Greedy (20)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -373,6 +374,7 @@ _Last synced 2026-12-23 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2214 | [Minimum Health to Beat Game](greedy/2214-minimum-health-to-beat-game) | Medium | [Java](greedy/2214-minimum-health-to-beat-game/solution.java) |
 | 2429 | [Minimize XOR](greedy/2429-minimize-xor) | Medium | [Java](greedy/2429-minimize-xor/solution.java) |
 | 2567 | [Minimum Score by Changing Two Elements](greedy/2567-minimum-score-by-changing-two-elements) | Medium | [Java](greedy/2567-minimum-score-by-changing-two-elements/solution.java) |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](greedy/3545-minimum-deletions-for-at-most-k-distinct-characters) | Easy | [Java](greedy/3545-minimum-deletions-for-at-most-k-distinct-characters/solution.java) |
 | 3720 | [Lexicographically Smallest Permutation Greater Than Target](greedy/3720-lexicographically-smallest-permutation-greater-than-target) | Medium | [Java](greedy/3720-lexicographically-smallest-permutation-greater-than-target/solution.java) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](greedy/3732-maximum-product-of-three-elements-after-one-replacement) | Medium | [Java](greedy/3732-maximum-product-of-three-elements-after-one-replacement/solution.java) |
 | 3806 | [Maximum Bitwise AND After Increment Operations](greedy/3806-maximum-bitwise-and-after-increment-operations) | Hard | [Java](greedy/3806-maximum-bitwise-and-after-increment-operations/solution.java) |
@@ -384,7 +386,7 @@ _Last synced 2026-12-23 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 705 | [Design HashSet](hash-function/0705-design-hashset) | Easy | [Java](hash-function/0705-design-hashset/solution.java) |
 | 706 | [Design HashMap](hash-function/0706-design-hashmap) | Easy | [Java](hash-function/0706-design-hashmap/solution.java) |
 
-## Hash Table (9)
+## Hash Table (10)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -395,6 +397,7 @@ _Last synced 2026-12-23 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 205 | [Isomorphic Strings](hash-table/0205-isomorphic-strings) | Easy | [Java](hash-table/0205-isomorphic-strings/solution.java) |
 | 929 | [Unique Email Addresses](hash-table/0929-unique-email-addresses) | Easy | [Java](hash-table/0929-unique-email-addresses/solution.java) |
 | 953 | [Verifying an Alien Dictionary](hash-table/0953-verifying-an-alien-dictionary) | Easy | [C++](hash-table/0953-verifying-an-alien-dictionary/solution.cpp) |
+| 1512 | [Number of Good Pairs](hash-table/1512-number-of-good-pairs) | Easy | [Java](hash-table/1512-number-of-good-pairs/solution.java) |
 | 3471 | [Find the Largest Almost Missing Integer](hash-table/3471-find-the-largest-almost-missing-integer) | Easy | [C++](hash-table/3471-find-the-largest-almost-missing-integer/solution.cpp) |
 | 3718 | [Smallest Missing Multiple of K](hash-table/3718-smallest-missing-multiple-of-k) | Easy | [Java](hash-table/3718-smallest-missing-multiple-of-k/solution.java) |
 
@@ -470,9 +473,9 @@ _Last synced 2026-12-23 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | --- | --- | --- | --- |
 | 7 | [Reverse Integer](math/0007-reverse-integer) | Medium | [Java](math/0007-reverse-integer/solution.java) |
 | 9 | [Palindrome Number](math/0009-palindrome-number) | Easy | [Java](math/0009-palindrome-number/solution.java) |
-| 50 | [Pow(x, n)](math/0050-powx-n) | Medium | [Java](math/0050-powx-n/solution.java) |
 | 66 | [Plus One](math/0066-plus-one) | Easy | [Java](math/0066-plus-one/solution.java) |
 | 168 | [Excel Sheet Column Title](math/0168-excel-sheet-column-title) | Easy | [Java](math/0168-excel-sheet-column-title/solution.java) |
+| 319 | [Bulb Switcher](math/0319-bulb-switcher) | Medium | [Java](math/0319-bulb-switcher/solution.java) |
 | 453 | [Minimum Moves to Equal Array Elements](math/0453-minimum-moves-to-equal-array-elements) | Medium | [Java](math/0453-minimum-moves-to-equal-array-elements/solution.java) |
 | 1071 | [Greatest Common Divisor of Strings](math/1071-greatest-common-divisor-of-strings) | Easy | [Java](math/1071-greatest-common-divisor-of-strings/solution.java) |
 | 1822 | [Sign of the Product of an Array](math/1822-sign-of-the-product-of-an-array) | Easy | [Java](math/1822-sign-of-the-product-of-an-array/solution.java) |
@@ -569,6 +572,13 @@ _Last synced 2026-12-23 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 387 | [First Unique Character in a String](queue/0387-first-unique-character-in-a-string) | Easy | [Java](queue/0387-first-unique-character-in-a-string/solution.java) |
 | 649 | [Dota2 Senate](queue/0649-dota2-senate) | Medium | [Java](queue/0649-dota2-senate/solution.java) |
 | 3191 | [Minimum Operations to Make Binary Array Elements Equal to One I](queue/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) | Medium | [Java](queue/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/solution.java) |
+
+## Recursion (2)
+
+| # | Problem | Difficulty | Solutions |
+| --- | --- | --- | --- |
+| 50 | [Pow(x, n)](recursion/0050-powx-n) | Medium | [Java](recursion/0050-powx-n/solution.java) |
+| 231 | [Power of Two](recursion/0231-power-of-two) | Easy | [Java](recursion/0231-power-of-two/solution.java) |
 
 ## Rolling Hash (3)
 
@@ -753,7 +763,7 @@ _Last synced 2026-12-23 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 26 | [Remove Duplicates from Sorted Array](two-pointers/0026-remove-duplicates-from-sorted-array) | Easy | [Java](two-pointers/0026-remove-duplicates-from-sorted-array/solution.java) |
 | 27 | [Remove Element](two-pointers/0027-remove-element) | Easy | [Java](two-pointers/0027-remove-element/solution.java) |
 | 31 | [Next Permutation](two-pointers/0031-next-permutation) | Medium | [Java](two-pointers/0031-next-permutation/solution.java) |
-| 75 | [Sort Colors](two-pointers/0075-sort-colors) | Medium | [C++](two-pointers/0075-sort-colors/solution.cpp) |
+| 75 | [Sort Colors](two-pointers/0075-sort-colors) | Medium | [C++](two-pointers/0075-sort-colors/solution.cpp) [Java](two-pointers/0075-sort-colors/solution.java) |
 | 80 | [Remove Duplicates from Sorted Array II](two-pointers/0080-remove-duplicates-from-sorted-array-ii) | Medium | [Java](two-pointers/0080-remove-duplicates-from-sorted-array-ii/solution.java) |
 | 88 | [Merge Sorted Array](two-pointers/0088-merge-sorted-array) | Easy | [Java](two-pointers/0088-merge-sorted-array/solution.java) |
 | 125 | [Valid Palindrome](two-pointers/0125-valid-palindrome) | Easy | [Java](two-pointers/0125-valid-palindrome/solution.java) |
