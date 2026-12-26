@@ -920,6 +920,31 @@
       ]
     ]
   },
+  "bulb-switcher-ii": {
+    "difficulty": "Medium",
+    "frontend_id": "672",
+    "paid_only": false,
+    "slug": "bulb-switcher-ii",
+    "title": "Bulb Switcher II",
+    "topics": [
+      [
+        "Math",
+        "math"
+      ],
+      [
+        "Bit Manipulation",
+        "bit-manipulation"
+      ],
+      [
+        "Depth-First Search",
+        "depth-first-search"
+      ],
+      [
+        "Breadth-First Search",
+        "breadth-first-search"
+      ]
+    ]
+  },
   "burst-balloons": {
     "difficulty": "Hard",
     "frontend_id": "312",
@@ -2183,6 +2208,23 @@
       ]
     ]
   },
+  "delete-the-middle-node-of-a-linked-list": {
+    "difficulty": "Medium",
+    "frontend_id": "2095",
+    "paid_only": false,
+    "slug": "delete-the-middle-node-of-a-linked-list",
+    "title": "Delete the Middle Node of a Linked List",
+    "topics": [
+      [
+        "Linked List",
+        "linked-list"
+      ],
+      [
+        "Two Pointers",
+        "two-pointers"
+      ]
+    ]
+  },
   "design-a-stack-with-increment-operation": {
     "difficulty": "Medium",
     "frontend_id": "1381",
@@ -2929,6 +2971,31 @@
       [
         "Sorting",
         "sorting"
+      ]
+    ]
+  },
+  "equal-row-and-column-pairs": {
+    "difficulty": "Medium",
+    "frontend_id": "2352",
+    "paid_only": false,
+    "slug": "equal-row-and-column-pairs",
+    "title": "Equal Row and Column Pairs",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Matrix",
+        "matrix"
+      ],
+      [
+        "Simulation",
+        "simulation"
       ]
     ]
   },
@@ -4709,6 +4776,19 @@
       ]
     ]
   },
+  "kids-with-the-greatest-number-of-candies": {
+    "difficulty": "Easy",
+    "frontend_id": "1431",
+    "paid_only": false,
+    "slug": "kids-with-the-greatest-number-of-candies",
+    "title": "Kids With the Greatest Number of Candies",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ]
+    ]
+  },
   "koko-eating-bananas": {
     "difficulty": "Medium",
     "frontend_id": "875",
@@ -6206,6 +6286,31 @@
       ]
     ]
   },
+  "maximum-level-sum-of-a-binary-tree": {
+    "difficulty": "Medium",
+    "frontend_id": "1161",
+    "paid_only": false,
+    "slug": "maximum-level-sum-of-a-binary-tree",
+    "title": "Maximum Level Sum of a Binary Tree",
+    "topics": [
+      [
+        "Tree",
+        "tree"
+      ],
+      [
+        "Depth-First Search",
+        "depth-first-search"
+      ],
+      [
+        "Breadth-First Search",
+        "breadth-first-search"
+      ],
+      [
+        "Binary Tree",
+        "binary-tree"
+      ]
+    ]
+  },
   "maximum-nesting-depth-of-the-parentheses": {
     "difficulty": "Easy",
     "frontend_id": "1614",
@@ -6320,6 +6425,23 @@
       [
         "Greedy",
         "greedy"
+      ]
+    ]
+  },
+  "maximum-number-of-vowels-in-a-substring-of-given-length": {
+    "difficulty": "Medium",
+    "frontend_id": "1456",
+    "paid_only": false,
+    "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+    "title": "Maximum Number of Vowels in a Substring of Given Length",
+    "topics": [
+      [
+        "String",
+        "string"
+      ],
+      [
+        "Sliding Window",
+        "sliding-window"
       ]
     ]
   },
@@ -8514,6 +8636,27 @@
       ]
     ]
   },
+  "path-sum-iii": {
+    "difficulty": "Medium",
+    "frontend_id": "437",
+    "paid_only": false,
+    "slug": "path-sum-iii",
+    "title": "Path Sum III",
+    "topics": [
+      [
+        "Tree",
+        "tree"
+      ],
+      [
+        "Depth-First Search",
+        "depth-first-search"
+      ],
+      [
+        "Binary Tree",
+        "binary-tree"
+      ]
+    ]
+  },
   "path-with-maximum-gold": {
     "difficulty": "Medium",
     "frontend_id": "1219",
@@ -9560,6 +9703,40 @@
       [
         "Bracket Sequences",
         "bracket-sequences"
+      ]
+    ]
+  },
+  "reverse-vowels-of-a-string": {
+    "difficulty": "Easy",
+    "frontend_id": "345",
+    "paid_only": false,
+    "slug": "reverse-vowels-of-a-string",
+    "title": "Reverse Vowels of a String",
+    "topics": [
+      [
+        "Two Pointers",
+        "two-pointers"
+      ],
+      [
+        "String",
+        "string"
+      ]
+    ]
+  },
+  "reverse-words-in-a-string": {
+    "difficulty": "Medium",
+    "frontend_id": "151",
+    "paid_only": false,
+    "slug": "reverse-words-in-a-string",
+    "title": "Reverse Words in a String",
+    "topics": [
+      [
+        "Two Pointers",
+        "two-pointers"
+      ],
+      [
+        "String",
+        "string"
       ]
     ]
   },

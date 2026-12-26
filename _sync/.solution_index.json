@@ -1577,6 +1577,47 @@
       }
     ]
   },
+  "bulb-switcher-ii": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "672",
+      "paid_only": false,
+      "slug": "bulb-switcher-ii",
+      "title": "Bulb Switcher II",
+      "topics": [
+        [
+          "Math",
+          "math"
+        ],
+        [
+          "Bit Manipulation",
+          "bit-manipulation"
+        ],
+        [
+          "Depth-First Search",
+          "depth-first-search"
+        ],
+        [
+          "Breadth-First Search",
+          "breadth-first-search"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2224702412,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "41.4 MB",
+        "runtime": "0 ms",
+        "slug": "bulb-switcher-ii",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798218170,
+        "title": "Bulb Switcher II"
+      }
+    ]
+  },
   "burst-balloons": {
     "question": {
       "difficulty": "Hard",
@@ -3842,6 +3883,39 @@
       }
     ]
   },
+  "delete-the-middle-node-of-a-linked-list": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "2095",
+      "paid_only": false,
+      "slug": "delete-the-middle-node-of-a-linked-list",
+      "title": "Delete the Middle Node of a Linked List",
+      "topics": [
+        [
+          "Linked List",
+          "linked-list"
+        ],
+        [
+          "Two Pointers",
+          "two-pointers"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2224803108,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "202.3 MB",
+        "runtime": "4 ms",
+        "slug": "delete-the-middle-node-of-a-linked-list",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798231432,
+        "title": "Delete the Middle Node of a Linked List"
+      }
+    ]
+  },
   "design-a-stack-with-increment-operation": {
     "question": {
       "difficulty": "Medium",
@@ -5067,6 +5141,47 @@
         "status": "Accepted",
         "timestamp": 1794263996,
         "title": "Eliminate Maximum Number of Monsters"
+      }
+    ]
+  },
+  "equal-row-and-column-pairs": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "2352",
+      "paid_only": false,
+      "slug": "equal-row-and-column-pairs",
+      "title": "Equal Row and Column Pairs",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "Matrix",
+          "matrix"
+        ],
+        [
+          "Simulation",
+          "simulation"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2224827812,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "49.7 MB",
+        "runtime": "32 ms",
+        "slug": "equal-row-and-column-pairs",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798239391,
+        "title": "Equal Row and Column Pairs"
       }
     ]
   },
@@ -8039,6 +8154,35 @@
       }
     ]
   },
+  "kids-with-the-greatest-number-of-candies": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "1431",
+      "paid_only": false,
+      "slug": "kids-with-the-greatest-number-of-candies",
+      "title": "Kids With the Greatest Number of Candies",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2224796424,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "43.6 MB",
+        "runtime": "1 ms",
+        "slug": "kids-with-the-greatest-number-of-candies",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798229818,
+        "title": "Kids With the Greatest Number of Candies"
+      }
+    ]
+  },
   "koko-eating-bananas": {
     "question": {
       "difficulty": "Medium",
@@ -10477,6 +10621,47 @@
       }
     ]
   },
+  "maximum-level-sum-of-a-binary-tree": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "1161",
+      "paid_only": false,
+      "slug": "maximum-level-sum-of-a-binary-tree",
+      "title": "Maximum Level Sum of a Binary Tree",
+      "topics": [
+        [
+          "Tree",
+          "tree"
+        ],
+        [
+          "Depth-First Search",
+          "depth-first-search"
+        ],
+        [
+          "Breadth-First Search",
+          "breadth-first-search"
+        ],
+        [
+          "Binary Tree",
+          "binary-tree"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2224830503,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "48.6 MB",
+        "runtime": "8 ms",
+        "slug": "maximum-level-sum-of-a-binary-tree",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798240473,
+        "title": "Maximum Level Sum of a Binary Tree"
+      }
+    ]
+  },
   "maximum-nesting-depth-of-the-parentheses": {
     "question": {
       "difficulty": "Easy",
@@ -10671,6 +10856,39 @@
         "status": "Accepted",
         "timestamp": 1789591975,
         "title": "Maximum Number of Non-overlapping Palindrome Substrings"
+      }
+    ]
+  },
+  "maximum-number-of-vowels-in-a-substring-of-given-length": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "1456",
+      "paid_only": false,
+      "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+      "title": "Maximum Number of Vowels in a Substring of Given Length",
+      "topics": [
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Sliding Window",
+          "sliding-window"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2224833146,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "45.8 MB",
+        "runtime": "20 ms",
+        "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798241559,
+        "title": "Maximum Number of Vowels in a Substring of Given Length"
       }
     ]
   },
@@ -14386,6 +14604,43 @@
       }
     ]
   },
+  "path-sum-iii": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "437",
+      "paid_only": false,
+      "slug": "path-sum-iii",
+      "title": "Path Sum III",
+      "topics": [
+        [
+          "Tree",
+          "tree"
+        ],
+        [
+          "Depth-First Search",
+          "depth-first-search"
+        ],
+        [
+          "Binary Tree",
+          "binary-tree"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2224813339,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "45.7 MB",
+        "runtime": "4 ms",
+        "slug": "path-sum-iii",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798234294,
+        "title": "Path Sum III"
+      }
+    ]
+  },
   "path-with-maximum-gold": {
     "question": {
       "difficulty": "Medium",
@@ -16220,6 +16475,72 @@
         "status": "Accepted",
         "timestamp": 1791072756,
         "title": "Reverse Substrings Between Each Pair of Parentheses"
+      }
+    ]
+  },
+  "reverse-vowels-of-a-string": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "345",
+      "paid_only": false,
+      "slug": "reverse-vowels-of-a-string",
+      "title": "Reverse Vowels of a String",
+      "topics": [
+        [
+          "Two Pointers",
+          "two-pointers"
+        ],
+        [
+          "String",
+          "string"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2224799404,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "45.7 MB",
+        "runtime": "4 ms",
+        "slug": "reverse-vowels-of-a-string",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798230507,
+        "title": "Reverse Vowels of a String"
+      }
+    ]
+  },
+  "reverse-words-in-a-string": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "151",
+      "paid_only": false,
+      "slug": "reverse-words-in-a-string",
+      "title": "Reverse Words in a String",
+      "topics": [
+        [
+          "Two Pointers",
+          "two-pointers"
+        ],
+        [
+          "String",
+          "string"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2224801754,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "43.7 MB",
+        "runtime": "7 ms",
+        "slug": "reverse-words-in-a-string",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798231087,
+        "title": "Reverse Words in a String"
       }
     ]
   },

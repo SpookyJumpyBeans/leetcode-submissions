@@ -6,31 +6,32 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**534 problems solved** &nbsp;·&nbsp; 144 Easy &nbsp;·&nbsp; 311 Medium &nbsp;·&nbsp; 79 Hard
+**543 problems solved** &nbsp;·&nbsp; 146 Easy &nbsp;·&nbsp; 318 Medium &nbsp;·&nbsp; 79 Hard
 
 Languages: C++, Java, MySQL
 
 41 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-26 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **6 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **174** active days
+🔥 **7 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **175** active days
 
-![1149 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-25)
+![1176 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-26)
 
-<sub>**1149** submissions in the last 53 weeks, by UTC day. Updated 2026-12-25.</sub>
+<sub>**1176** submissions in the last 53 weeks, by UTC day. Updated 2026-12-26.</sub>
 <!-- leetcode-streak:end -->
 
-## Array (4)
+## Array (5)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 57 | [Insert Interval](array/0057-insert-interval) | Medium | [Java](array/0057-insert-interval/solution.java) |
 | 485 | [Max Consecutive Ones](array/0485-max-consecutive-ones) | Easy | [Java](array/0485-max-consecutive-ones/solution.java) |
 | 674 | [Longest Continuous Increasing Subsequence](array/0674-longest-continuous-increasing-subsequence) | Easy | [Java](array/0674-longest-continuous-increasing-subsequence/solution.java) |
+| 1431 | [Kids With the Greatest Number of Candies](array/1431-kids-with-the-greatest-number-of-candies) | Easy | [Java](array/1431-kids-with-the-greatest-number-of-candies/solution.java) |
 | 2798 | [Number of Employees Who Met the Target](array/2798-number-of-employees-who-met-the-target) | Easy | [Java](array/2798-number-of-employees-who-met-the-target/solution.java) |
 
 ## Backtracking (16)
@@ -179,12 +180,13 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1757 | [Recyclable and Low Fat Products](database/1757-recyclable-and-low-fat-products) | Easy | [MySQL](database/1757-recyclable-and-low-fat-products/solution.sql) |
 | 2356 | [Number of Unique Subjects Taught by Each Teacher](database/2356-number-of-unique-subjects-taught-by-each-teacher) | Easy | [MySQL](database/2356-number-of-unique-subjects-taught-by-each-teacher/solution.sql) |
 
-## Depth-First Search (4)
+## Depth-First Search (5)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 417 | [Pacific Atlantic Water Flow](depth-first-search/0417-pacific-atlantic-water-flow) | Medium | [Java](depth-first-search/0417-pacific-atlantic-water-flow/solution.java) |
 | 463 | [Island Perimeter](depth-first-search/0463-island-perimeter) | Easy | [C++](depth-first-search/0463-island-perimeter/solution.cpp) |
+| 672 | [Bulb Switcher II](depth-first-search/0672-bulb-switcher-ii) | Medium | [Java](depth-first-search/0672-bulb-switcher-ii/solution.java) |
 | 733 | [Flood Fill](depth-first-search/0733-flood-fill) | Easy | [Java](depth-first-search/0733-flood-fill/solution.java) |
 | 1992 | [Find All Groups of Farmland](depth-first-search/1992-find-all-groups-of-farmland) | Medium | [Java](depth-first-search/1992-find-all-groups-of-farmland/solution.java) |
 
@@ -441,7 +443,7 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 173 | [Binary Search Tree Iterator](iterator/0173-binary-search-tree-iterator) | Medium | [Java](iterator/0173-binary-search-tree-iterator/solution.java) |
 | 900 | [RLE Iterator](iterator/0900-rle-iterator) | Medium | [Java](iterator/0900-rle-iterator/solution.java) |
 
-## Linked List (21)
+## Linked List (22)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -463,6 +465,7 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 641 | [Design Circular Deque](linked-list/0641-design-circular-deque) | Medium | [Java](linked-list/0641-design-circular-deque/solution.java) |
 | 876 | [Middle of the Linked List](linked-list/0876-middle-of-the-linked-list) | Easy | [Java](linked-list/0876-middle-of-the-linked-list/solution.java) |
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](linked-list/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) | Medium | [Java](linked-list/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/solution.java) |
+| 2095 | [Delete the Middle Node of a Linked List](linked-list/2095-delete-the-middle-node-of-a-linked-list) | Medium | [Java](linked-list/2095-delete-the-middle-node-of-a-linked-list/solution.java) |
 | 2130 | [Maximum Twin Sum of a Linked List](linked-list/2130-maximum-twin-sum-of-a-linked-list) | Medium | [Java](linked-list/2130-maximum-twin-sum-of-a-linked-list/solution.java) |
 | 2181 | [Merge Nodes in Between Zeros](linked-list/2181-merge-nodes-in-between-zeros) | Medium | [Java](linked-list/2181-merge-nodes-in-between-zeros/solution.java) |
 | 2326 | [Spiral Matrix IV](linked-list/2326-spiral-matrix-iv) | Medium | [Java](linked-list/2326-spiral-matrix-iv/solution.java) |
@@ -487,7 +490,7 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3870 | [Count Commas in Range](math/3870-count-commas-in-range) | Easy | [Java](math/3870-count-commas-in-range/solution.java) |
 | 3871 | [Count Commas in Range II](math/3871-count-commas-in-range-ii) | Medium | [Java](math/3871-count-commas-in-range-ii/solution.java) |
 
-## Matrix (9)
+## Matrix (10)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -498,6 +501,7 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 867 | [Transpose Matrix](matrix/0867-transpose-matrix) | Easy | [Java](matrix/0867-transpose-matrix/solution.java) |
 | 1672 | [Richest Customer Wealth](matrix/1672-richest-customer-wealth) | Easy | [Java](matrix/1672-richest-customer-wealth/solution.java) |
 | 2061 | [Number of Spaces Cleaning Robot Cleaned](matrix/2061-number-of-spaces-cleaning-robot-cleaned) | Medium | [Java](matrix/2061-number-of-spaces-cleaning-robot-cleaned/solution.java) |
+| 2352 | [Equal Row and Column Pairs](matrix/2352-equal-row-and-column-pairs) | Medium | [Java](matrix/2352-equal-row-and-column-pairs/solution.java) |
 | 2373 | [Largest Local Values in a Matrix](matrix/2373-largest-local-values-in-a-matrix) | Easy | [Java](matrix/2373-largest-local-values-in-a-matrix/solution.java) |
 | 2946 | [Matrix Similarity After Cyclic Shifts](matrix/2946-matrix-similarity-after-cyclic-shifts) | Easy | [Java](matrix/2946-matrix-similarity-after-cyclic-shifts/solution.java) |
 
@@ -623,7 +627,7 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3360 | [Stone Removal Game](simulation/3360-stone-removal-game) | Easy | [Java](simulation/3360-stone-removal-game/solution.java) |
 | 3498 | [Reverse Degree of a String](simulation/3498-reverse-degree-of-a-string) | Easy | [Java](simulation/3498-reverse-degree-of-a-string/solution.java) |
 
-## Sliding Window (9)
+## Sliding Window (10)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -634,6 +638,7 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 438 | [Find All Anagrams in a String](sliding-window/0438-find-all-anagrams-in-a-string) | Medium | [C++](sliding-window/0438-find-all-anagrams-in-a-string/solution.cpp) |
 | 1358 | [Number of Substrings Containing All Three Characters](sliding-window/1358-number-of-substrings-containing-all-three-characters) | Medium | [Java](sliding-window/1358-number-of-substrings-containing-all-three-characters/solution.java) |
 | 1423 | [Maximum Points You Can Obtain from Cards](sliding-window/1423-maximum-points-you-can-obtain-from-cards) | Medium | [Java](sliding-window/1423-maximum-points-you-can-obtain-from-cards/solution.java) |
+| 1456 | [Maximum Number of Vowels in a Substring of Given Length](sliding-window/1456-maximum-number-of-vowels-in-a-substring-of-given-length) | Medium | [Java](sliding-window/1456-maximum-number-of-vowels-in-a-substring-of-given-length/solution.java) |
 | 3090 | [Maximum Length Substring With Two Occurrences](sliding-window/3090-maximum-length-substring-with-two-occurrences) | Easy | [Java](sliding-window/3090-maximum-length-substring-with-two-occurrences/solution.java) |
 | 3208 | [Alternating Groups II](sliding-window/3208-alternating-groups-ii) | Medium | [Java](sliding-window/3208-alternating-groups-ii/solution.java) |
 
@@ -697,7 +702,7 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 572 | [Subtree of Another Tree](string-matching/0572-subtree-of-another-tree) | Easy | [Java](string-matching/0572-subtree-of-another-tree/solution.java) |
 | 2301 | [Match Substring After Replacement](string-matching/2301-match-substring-after-replacement) | Hard | [Java](string-matching/2301-match-substring-after-replacement/solution.java) |
 
-## Tree (37)
+## Tree (39)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -718,6 +723,7 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 236 | [Lowest Common Ancestor of a Binary Tree](tree/0236-lowest-common-ancestor-of-a-binary-tree) | Medium | [Java](tree/0236-lowest-common-ancestor-of-a-binary-tree/solution.java) |
 | 297 | [Serialize and Deserialize Binary Tree](tree/0297-serialize-and-deserialize-binary-tree) | Hard | [Java](tree/0297-serialize-and-deserialize-binary-tree/solution.java) |
 | 427 | [Construct Quad Tree](tree/0427-construct-quad-tree) | Medium | [Java](tree/0427-construct-quad-tree/solution.java) |
+| 437 | [Path Sum III](tree/0437-path-sum-iii) | Medium | [Java](tree/0437-path-sum-iii/solution.java) |
 | 450 | [Delete Node in a BST](tree/0450-delete-node-in-a-bst) | Medium | [Java](tree/0450-delete-node-in-a-bst/solution.java) |
 | 508 | [Most Frequent Subtree Sum](tree/0508-most-frequent-subtree-sum) | Medium | [Java](tree/0508-most-frequent-subtree-sum/solution.java) |
 | 513 | [Find Bottom Left Tree Value](tree/0513-find-bottom-left-tree-value) | Medium | [Java](tree/0513-find-bottom-left-tree-value/solution.java) |
@@ -726,6 +732,7 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 742 | [Closest Leaf in a Binary Tree](tree/0742-closest-leaf-in-a-binary-tree) | Medium | [Java](tree/0742-closest-leaf-in-a-binary-tree/solution.java) |
 | 938 | [Range Sum of BST](tree/0938-range-sum-of-bst) | Easy | [Java](tree/0938-range-sum-of-bst/solution.java) |
 | 998 | [Maximum Binary Tree II](tree/0998-maximum-binary-tree-ii) | Medium | [Java](tree/0998-maximum-binary-tree-ii/solution.java) |
+| 1161 | [Maximum Level Sum of a Binary Tree](tree/1161-maximum-level-sum-of-a-binary-tree) | Medium | [Java](tree/1161-maximum-level-sum-of-a-binary-tree/solution.java) |
 | 1325 | [Delete Leaves With a Given Value](tree/1325-delete-leaves-with-a-given-value) | Medium | [Java](tree/1325-delete-leaves-with-a-given-value/solution.java) |
 | 1376 | [Time Needed to Inform All Employees](tree/1376-time-needed-to-inform-all-employees) | Medium | [Java](tree/1376-time-needed-to-inform-all-employees/solution.java) |
 | 1443 | [Minimum Time to Collect All Apples in a Tree](tree/1443-minimum-time-to-collect-all-apples-in-a-tree) | Medium | [Java](tree/1443-minimum-time-to-collect-all-apples-in-a-tree/solution.java) |
@@ -752,7 +759,7 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2707 | [Extra Characters in a String](trie/2707-extra-characters-in-a-string) | Medium | [C++](trie/2707-extra-characters-in-a-string/solution.cpp) |
 | 3043 | [Find the Length of the Longest Common Prefix](trie/3043-find-the-length-of-the-longest-common-prefix) | Medium | [Java](trie/3043-find-the-length-of-the-longest-common-prefix/solution.java) |
 
-## Two Pointers (28)
+## Two Pointers (30)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -767,12 +774,14 @@ _Last synced 2026-12-25 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 80 | [Remove Duplicates from Sorted Array II](two-pointers/0080-remove-duplicates-from-sorted-array-ii) | Medium | [Java](two-pointers/0080-remove-duplicates-from-sorted-array-ii/solution.java) |
 | 88 | [Merge Sorted Array](two-pointers/0088-merge-sorted-array) | Easy | [Java](two-pointers/0088-merge-sorted-array/solution.java) |
 | 125 | [Valid Palindrome](two-pointers/0125-valid-palindrome) | Easy | [Java](two-pointers/0125-valid-palindrome/solution.java) |
+| 151 | [Reverse Words in a String](two-pointers/0151-reverse-words-in-a-string) | Medium | [Java](two-pointers/0151-reverse-words-in-a-string/solution.java) |
 | 167 | [Two Sum II - Input Array Is Sorted](two-pointers/0167-two-sum-ii-input-array-is-sorted) | Medium | [Java](two-pointers/0167-two-sum-ii-input-array-is-sorted/solution.java) |
 | 189 | [Rotate Array](two-pointers/0189-rotate-array) | Medium | [Java](two-pointers/0189-rotate-array/solution.java) |
 | 202 | [Happy Number](two-pointers/0202-happy-number) | Easy | [Java](two-pointers/0202-happy-number/solution.java) |
 | 283 | [Move Zeroes](two-pointers/0283-move-zeroes) | Easy | [Java](two-pointers/0283-move-zeroes/solution.java) |
 | 287 | [Find the Duplicate Number](two-pointers/0287-find-the-duplicate-number) | Medium | [Java](two-pointers/0287-find-the-duplicate-number/solution.java) |
 | 344 | [Reverse String](two-pointers/0344-reverse-string) | Easy | [Java](two-pointers/0344-reverse-string/solution.java) |
+| 345 | [Reverse Vowels of a String](two-pointers/0345-reverse-vowels-of-a-string) | Easy | [Java](two-pointers/0345-reverse-vowels-of-a-string/solution.java) |
 | 557 | [Reverse Words in a String III](two-pointers/0557-reverse-words-in-a-string-iii) | Easy | [Java](two-pointers/0557-reverse-words-in-a-string-iii/solution.java) |
 | 567 | [Permutation in String](two-pointers/0567-permutation-in-string) | Medium | [C++](two-pointers/0567-permutation-in-string/solution.cpp) [Java](two-pointers/0567-permutation-in-string/solution.java) |
 | 680 | [Valid Palindrome II](two-pointers/0680-valid-palindrome-ii) | Easy | [Java](two-pointers/0680-valid-palindrome-ii/solution.java) |
