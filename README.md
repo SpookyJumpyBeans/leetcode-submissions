@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**543 problems solved** &nbsp;·&nbsp; 146 Easy &nbsp;·&nbsp; 318 Medium &nbsp;·&nbsp; 79 Hard
+**544 problems solved** &nbsp;·&nbsp; 147 Easy &nbsp;·&nbsp; 318 Medium &nbsp;·&nbsp; 79 Hard
 
 Languages: C++, Java, MySQL
 
 41 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-26 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-27 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **7 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **175** active days
+🔥 **8 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **176** active days
 
-![1176 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-26)
+![1177 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-27)
 
-<sub>**1176** submissions in the last 53 weeks, by UTC day. Updated 2026-12-26.</sub>
+<sub>**1177** submissions in the last 53 weeks, by UTC day. Updated 2026-12-27.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (5)
@@ -612,7 +612,7 @@ _Last synced 2026-12-26 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1514 | [Path with Maximum Probability](shortest-path/1514-path-with-maximum-probability) | Medium | [Java](shortest-path/1514-path-with-maximum-probability/solution.java) |
 | 2976 | [Minimum Cost to Convert String I](shortest-path/2976-minimum-cost-to-convert-string-i) | Medium | [Java](shortest-path/2976-minimum-cost-to-convert-string-i/solution.java) |
 
-## Simulation (10)
+## Simulation (11)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -626,6 +626,7 @@ _Last synced 2026-12-26 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3069 | [Distribute Elements Into Two Arrays I](simulation/3069-distribute-elements-into-two-arrays-i) | Easy | [C++](simulation/3069-distribute-elements-into-two-arrays-i/solution.cpp) |
 | 3360 | [Stone Removal Game](simulation/3360-stone-removal-game) | Easy | [Java](simulation/3360-stone-removal-game/solution.java) |
 | 3498 | [Reverse Degree of a String](simulation/3498-reverse-degree-of-a-string) | Easy | [Java](simulation/3498-reverse-degree-of-a-string/solution.java) |
+| 3842 | [Toggle Light Bulbs](simulation/3842-toggle-light-bulbs) | Easy | [Java](simulation/3842-toggle-light-bulbs/solution.java) |
 
 ## Sliding Window (10)
 

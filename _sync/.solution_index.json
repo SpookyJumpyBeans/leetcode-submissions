@@ -19798,6 +19798,47 @@
       }
     ]
   },
+  "toggle-light-bulbs": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "3842",
+      "paid_only": false,
+      "slug": "toggle-light-bulbs",
+      "title": "Toggle Light Bulbs",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "Sorting",
+          "sorting"
+        ],
+        [
+          "Simulation",
+          "simulation"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2225417275,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "46.4 MB",
+        "runtime": "3 ms",
+        "slug": "toggle-light-bulbs",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798312714,
+        "title": "Toggle Light Bulbs"
+      }
+    ]
+  },
   "top-k-frequent-elements": {
     "question": {
       "difficulty": "Medium",

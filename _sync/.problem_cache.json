@@ -11702,6 +11702,31 @@
       ]
     ]
   },
+  "toggle-light-bulbs": {
+    "difficulty": "Easy",
+    "frontend_id": "3842",
+    "paid_only": false,
+    "slug": "toggle-light-bulbs",
+    "title": "Toggle Light Bulbs",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "Sorting",
+        "sorting"
+      ],
+      [
+        "Simulation",
+        "simulation"
+      ]
+    ]
+  },
   "top-k-frequent-elements": {
     "difficulty": "Medium",
     "frontend_id": "347",
