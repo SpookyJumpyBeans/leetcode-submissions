@@ -5038,6 +5038,35 @@
       }
     ]
   },
+  "domino-and-tromino-tiling": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "790",
+      "paid_only": false,
+      "slug": "domino-and-tromino-tiling",
+      "title": "Domino and Tromino Tiling",
+      "topics": [
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2225510717,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "42.3 MB",
+        "runtime": "1 ms",
+        "slug": "domino-and-tromino-tiling",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798337948,
+        "title": "Domino and Tromino Tiling"
+      }
+    ]
+  },
   "dota2-senate": {
     "question": {
       "difficulty": "Medium",
@@ -9484,6 +9513,43 @@
         "status": "Accepted",
         "timestamp": 1792906114,
         "title": "Longest Repeating Substring"
+      }
+    ]
+  },
+  "longest-subarray-of-1s-after-deleting-one-element": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "1493",
+      "paid_only": false,
+      "slug": "longest-subarray-of-1s-after-deleting-one-element",
+      "title": "Longest Subarray of 1's After Deleting One Element",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ],
+        [
+          "Sliding Window",
+          "sliding-window"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2225543297,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "72.5 MB",
+        "runtime": "3 ms",
+        "slug": "longest-subarray-of-1s-after-deleting-one-element",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798339720,
+        "title": "Longest Subarray of 1's After Deleting One Element"
       }
     ]
   },

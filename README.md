@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**544 problems solved** &nbsp;·&nbsp; 147 Easy &nbsp;·&nbsp; 318 Medium &nbsp;·&nbsp; 79 Hard
+**546 problems solved** &nbsp;·&nbsp; 147 Easy &nbsp;·&nbsp; 320 Medium &nbsp;·&nbsp; 79 Hard
 
 Languages: C++, Java, MySQL
 
 41 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-27 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-28 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **8 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **176** active days
+🔥 **9 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **177** active days
 
-![1177 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-27)
+![1182 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-28)
 
-<sub>**1177** submissions in the last 53 weeks, by UTC day. Updated 2026-12-27.</sub>
+<sub>**1182** submissions in the last 53 weeks, by UTC day. Updated 2026-12-28.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (5)
@@ -226,7 +226,7 @@ _Last synced 2026-12-27 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1756 | [Design Most Recently Used Queue](doubly-linked-list/1756-design-most-recently-used-queue) | Medium | [Java](doubly-linked-list/1756-design-most-recently-used-queue/solution.java) |
 | 2296 | [Design a Text Editor](doubly-linked-list/2296-design-a-text-editor) | Hard | [Java](doubly-linked-list/2296-design-a-text-editor/solution.java) |
 
-## Dynamic Programming (79)
+## Dynamic Programming (81)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -278,6 +278,7 @@ _Last synced 2026-12-27 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 678 | [Valid Parenthesis String](dynamic-programming/0678-valid-parenthesis-string) | Medium | [Java](dynamic-programming/0678-valid-parenthesis-string/solution.java) |
 | 741 | [Cherry Pickup](dynamic-programming/0741-cherry-pickup) | Hard | [Java](dynamic-programming/0741-cherry-pickup/solution.java) |
 | 746 | [Min Cost Climbing Stairs](dynamic-programming/0746-min-cost-climbing-stairs) | Easy | [Java](dynamic-programming/0746-min-cost-climbing-stairs/solution.java) |
+| 790 | [Domino and Tromino Tiling](dynamic-programming/0790-domino-and-tromino-tiling) | Medium | [Java](dynamic-programming/0790-domino-and-tromino-tiling/solution.java) |
 | 799 | [Champagne Tower](dynamic-programming/0799-champagne-tower) | Medium | [Java](dynamic-programming/0799-champagne-tower/solution.java) |
 | 845 | [Longest Mountain in Array](dynamic-programming/0845-longest-mountain-in-array) | Medium | [Java](dynamic-programming/0845-longest-mountain-in-array/solution.java) |
 | 940 | [Distinct Subsequences II](dynamic-programming/0940-distinct-subsequences-ii) | Hard | [Java](dynamic-programming/0940-distinct-subsequences-ii/solution.java) |
@@ -290,6 +291,7 @@ _Last synced 2026-12-27 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1155 | [Number of Dice Rolls With Target Sum](dynamic-programming/1155-number-of-dice-rolls-with-target-sum) | Medium | [Java](dynamic-programming/1155-number-of-dice-rolls-with-target-sum/solution.java) |
 | 1373 | [Maximum Sum BST in Binary Tree](dynamic-programming/1373-maximum-sum-bst-in-binary-tree) | Hard | [Java](dynamic-programming/1373-maximum-sum-bst-in-binary-tree/solution.java) |
 | 1463 | [Cherry Pickup II](dynamic-programming/1463-cherry-pickup-ii) | Hard | [Java](dynamic-programming/1463-cherry-pickup-ii/solution.java) |
+| 1493 | [Longest Subarray of 1's After Deleting One Element](dynamic-programming/1493-longest-subarray-of-1s-after-deleting-one-element) | Medium | [Java](dynamic-programming/1493-longest-subarray-of-1s-after-deleting-one-element/solution.java) |
 | 1871 | [Jump Game VII](dynamic-programming/1871-jump-game-vii) | Medium | [Java](dynamic-programming/1871-jump-game-vii/solution.java) |
 | 1911 | [Maximum Alternating Subsequence Sum](dynamic-programming/1911-maximum-alternating-subsequence-sum) | Medium | [Java](dynamic-programming/1911-maximum-alternating-subsequence-sum/solution.java) |
 | 1928 | [Minimum Cost to Reach Destination in Time](dynamic-programming/1928-minimum-cost-to-reach-destination-in-time) | Hard | [Java](dynamic-programming/1928-minimum-cost-to-reach-destination-in-time/solution.java) |

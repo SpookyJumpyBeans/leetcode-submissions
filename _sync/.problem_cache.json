@@ -2915,6 +2915,19 @@
       ]
     ]
   },
+  "domino-and-tromino-tiling": {
+    "difficulty": "Medium",
+    "frontend_id": "790",
+    "paid_only": false,
+    "slug": "domino-and-tromino-tiling",
+    "title": "Domino and Tromino Tiling",
+    "topics": [
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ]
+    ]
+  },
   "dota2-senate": {
     "difficulty": "Medium",
     "frontend_id": "649",
@@ -5583,6 +5596,27 @@
       [
         "Suffix Tree",
         "suffix-tree"
+      ]
+    ]
+  },
+  "longest-subarray-of-1s-after-deleting-one-element": {
+    "difficulty": "Medium",
+    "frontend_id": "1493",
+    "paid_only": false,
+    "slug": "longest-subarray-of-1s-after-deleting-one-element",
+    "title": "Longest Subarray of 1's After Deleting One Element",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ],
+      [
+        "Sliding Window",
+        "sliding-window"
       ]
     ]
   },
