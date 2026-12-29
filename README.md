@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**546 problems solved** &nbsp;·&nbsp; 147 Easy &nbsp;·&nbsp; 320 Medium &nbsp;·&nbsp; 79 Hard
+**549 problems solved** &nbsp;·&nbsp; 148 Easy &nbsp;·&nbsp; 322 Medium &nbsp;·&nbsp; 79 Hard
 
 Languages: C++, Java, MySQL
 
 41 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-28 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-29 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **9 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **177** active days
+🔥 **10 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **178** active days
 
-![1182 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-28)
+![1192 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-29)
 
-<sub>**1182** submissions in the last 53 weeks, by UTC day. Updated 2026-12-28.</sub>
+<sub>**1192** submissions in the last 53 weeks, by UTC day. Updated 2026-12-29.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (5)
@@ -226,7 +226,7 @@ _Last synced 2026-12-28 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1756 | [Design Most Recently Used Queue](doubly-linked-list/1756-design-most-recently-used-queue) | Medium | [Java](doubly-linked-list/1756-design-most-recently-used-queue/solution.java) |
 | 2296 | [Design a Text Editor](doubly-linked-list/2296-design-a-text-editor) | Hard | [Java](doubly-linked-list/2296-design-a-text-editor/solution.java) |
 
-## Dynamic Programming (81)
+## Dynamic Programming (82)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -276,6 +276,7 @@ _Last synced 2026-12-28 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 647 | [Palindromic Substrings](dynamic-programming/0647-palindromic-substrings) | Medium | [Java](dynamic-programming/0647-palindromic-substrings/solution.java) |
 | 650 | [2 Keys Keyboard](dynamic-programming/0650-2-keys-keyboard) | Medium | [Java](dynamic-programming/0650-2-keys-keyboard/solution.java) |
 | 678 | [Valid Parenthesis String](dynamic-programming/0678-valid-parenthesis-string) | Medium | [Java](dynamic-programming/0678-valid-parenthesis-string/solution.java) |
+| 714 | [Best Time to Buy and Sell Stock with Transaction Fee](dynamic-programming/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) | Medium | [Java](dynamic-programming/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/solution.java) |
 | 741 | [Cherry Pickup](dynamic-programming/0741-cherry-pickup) | Hard | [Java](dynamic-programming/0741-cherry-pickup/solution.java) |
 | 746 | [Min Cost Climbing Stairs](dynamic-programming/0746-min-cost-climbing-stairs) | Easy | [Java](dynamic-programming/0746-min-cost-climbing-stairs/solution.java) |
 | 790 | [Domino and Tromino Tiling](dynamic-programming/0790-domino-and-tromino-tiling) | Medium | [Java](dynamic-programming/0790-domino-and-tromino-tiling/solution.java) |
@@ -559,7 +560,7 @@ _Last synced 2026-12-28 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3408 | [Design Task Manager](ordered-set/3408-design-task-manager) | Medium | [Java](ordered-set/3408-design-task-manager/solution.java) |
 | 3885 | [Design Event Manager](ordered-set/3885-design-event-manager) | Medium | [Java](ordered-set/3885-design-event-manager/solution.java) |
 
-## Prefix Sum (7)
+## Prefix Sum (8)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -570,6 +571,7 @@ _Last synced 2026-12-28 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2219 | [Maximum Sum Score of Array](prefix-sum/2219-maximum-sum-score-of-array) | Medium | [Java](prefix-sum/2219-maximum-sum-score-of-array/solution.java) |
 | 2256 | [Minimum Average Difference](prefix-sum/2256-minimum-average-difference) | Medium | [Java](prefix-sum/2256-minimum-average-difference/solution.java) |
 | 2381 | [Shifting Letters II](prefix-sum/2381-shifting-letters-ii) | Medium | [Java](prefix-sum/2381-shifting-letters-ii/solution.java) |
+| 3964 | [Minimum Lights to Illuminate a Road](prefix-sum/3964-minimum-lights-to-illuminate-a-road) | Medium | [Java](prefix-sum/3964-minimum-lights-to-illuminate-a-road/solution.java) |
 
 ## Queue (3)
 
@@ -614,7 +616,7 @@ _Last synced 2026-12-28 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1514 | [Path with Maximum Probability](shortest-path/1514-path-with-maximum-probability) | Medium | [Java](shortest-path/1514-path-with-maximum-probability/solution.java) |
 | 2976 | [Minimum Cost to Convert String I](shortest-path/2976-minimum-cost-to-convert-string-i) | Medium | [Java](shortest-path/2976-minimum-cost-to-convert-string-i/solution.java) |
 
-## Simulation (11)
+## Simulation (12)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -629,6 +631,7 @@ _Last synced 2026-12-28 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3360 | [Stone Removal Game](simulation/3360-stone-removal-game) | Easy | [Java](simulation/3360-stone-removal-game/solution.java) |
 | 3498 | [Reverse Degree of a String](simulation/3498-reverse-degree-of-a-string) | Easy | [Java](simulation/3498-reverse-degree-of-a-string/solution.java) |
 | 3842 | [Toggle Light Bulbs](simulation/3842-toggle-light-bulbs) | Easy | [Java](simulation/3842-toggle-light-bulbs/solution.java) |
+| 3894 | [Traffic Signal Color](simulation/3894-traffic-signal-color) | Easy | [Java](simulation/3894-traffic-signal-color/solution.java) |
 
 ## Sliding Window (10)
 

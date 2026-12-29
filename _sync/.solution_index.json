@@ -793,14 +793,15 @@
         "title": "Best Time to Buy and Sell Stock"
       },
       {
-        "id": 2131169676,
+        "id": 2226277953,
         "lang": "java",
         "lang_name": "Java",
-        "memory": "94.6 MB",
+        "memory": "93.8 MB",
         "runtime": "1 ms",
         "slug": "best-time-to-buy-and-sell-stock",
+        "source": "leetcode",
         "status": "Accepted",
-        "timestamp": 1788561539,
+        "timestamp": 1798426555,
         "title": "Best Time to Buy and Sell Stock"
       }
     ]
@@ -871,6 +872,43 @@
         "status": "Accepted",
         "timestamp": 1794797415,
         "title": "Best Time to Buy and Sell Stock with Cooldown"
+      }
+    ]
+  },
+  "best-time-to-buy-and-sell-stock-with-transaction-fee": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "714",
+      "paid_only": false,
+      "slug": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+      "title": "Best Time to Buy and Sell Stock with Transaction Fee",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ],
+        [
+          "Greedy",
+          "greedy"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2226280735,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "77.4 MB",
+        "runtime": "41 ms",
+        "slug": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798427124,
+        "title": "Best Time to Buy and Sell Stock with Transaction Fee"
       }
     ]
   },
@@ -12587,6 +12625,39 @@
       }
     ]
   },
+  "minimum-lights-to-illuminate-a-road": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "3964",
+      "paid_only": false,
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "title": "Minimum Lights to Illuminate a Road",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Prefix Sum",
+          "prefix-sum"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2226274704,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "193.4 MB",
+        "runtime": "12 ms",
+        "slug": "minimum-lights-to-illuminate-a-road",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798425920,
+        "title": "Minimum Lights to Illuminate a Road"
+      }
+    ]
+  },
   "minimum-moves-to-equal-array-elements": {
     "question": {
       "difficulty": "Medium",
@@ -19995,6 +20066,43 @@
         "status": "Accepted",
         "timestamp": 1798063600,
         "title": "Total Appeal of A String"
+      }
+    ]
+  },
+  "traffic-signal-color": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "3894",
+      "paid_only": false,
+      "slug": "traffic-signal-color",
+      "title": "Traffic Signal Color",
+      "topics": [
+        [
+          "Math",
+          "math"
+        ],
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Simulation",
+          "simulation"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2226268547,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "42.6 MB",
+        "runtime": "1 ms",
+        "slug": "traffic-signal-color",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798424534,
+        "title": "Traffic Signal Color"
       }
     ]
   },

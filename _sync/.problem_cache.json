@@ -494,6 +494,27 @@
       ]
     ]
   },
+  "best-time-to-buy-and-sell-stock-with-transaction-fee": {
+    "difficulty": "Medium",
+    "frontend_id": "714",
+    "paid_only": false,
+    "slug": "best-time-to-buy-and-sell-stock-with-transaction-fee",
+    "title": "Best Time to Buy and Sell Stock with Transaction Fee",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ],
+      [
+        "Greedy",
+        "greedy"
+      ]
+    ]
+  },
   "big-countries": {
     "difficulty": "Easy",
     "frontend_id": "595",
@@ -7440,6 +7461,23 @@
       ]
     ]
   },
+  "minimum-lights-to-illuminate-a-road": {
+    "difficulty": "Medium",
+    "frontend_id": "3964",
+    "paid_only": false,
+    "slug": "minimum-lights-to-illuminate-a-road",
+    "title": "Minimum Lights to Illuminate a Road",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Prefix Sum",
+        "prefix-sum"
+      ]
+    ]
+  },
   "minimum-moves-to-equal-array-elements": {
     "difficulty": "Medium",
     "frontend_id": "453",
@@ -11820,6 +11858,27 @@
       [
         "Dynamic Programming",
         "dynamic-programming"
+      ]
+    ]
+  },
+  "traffic-signal-color": {
+    "difficulty": "Easy",
+    "frontend_id": "3894",
+    "paid_only": false,
+    "slug": "traffic-signal-color",
+    "title": "Traffic Signal Color",
+    "topics": [
+      [
+        "Math",
+        "math"
+      ],
+      [
+        "String",
+        "string"
+      ],
+      [
+        "Simulation",
+        "simulation"
       ]
     ]
   },
