@@ -7,4 +7,4 @@
 
 | Language | File | Runtime | Memory | Accepted |
 | --- | --- | --- | --- | --- |
-| Java | [solution.java](solution.java) | 13 ms | 82.3 MB | 2026-11-07 |
+| Java | [solution.java](solution.java) | 13 ms | 82.6 MB | 2026-12-29 |

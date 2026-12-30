@@ -6,25 +6,25 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**549 problems solved** &nbsp;·&nbsp; 148 Easy &nbsp;·&nbsp; 322 Medium &nbsp;·&nbsp; 79 Hard
+**555 problems solved** &nbsp;·&nbsp; 151 Easy &nbsp;·&nbsp; 323 Medium &nbsp;·&nbsp; 81 Hard
 
 Languages: C++, Java, MySQL
 
 41 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-29 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **10 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **178** active days
+🔥 **11 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **179** active days
 
-![1192 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-29)
+![1207 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-30)
 
-<sub>**1192** submissions in the last 53 weeks, by UTC day. Updated 2026-12-29.</sub>
+<sub>**1207** submissions in the last 53 weeks, by UTC day. Updated 2026-12-30.</sub>
 <!-- leetcode-streak:end -->
 
-## Array (5)
+## Array (6)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -32,6 +32,7 @@ _Last synced 2026-12-29 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 485 | [Max Consecutive Ones](array/0485-max-consecutive-ones) | Easy | [Java](array/0485-max-consecutive-ones/solution.java) |
 | 674 | [Longest Continuous Increasing Subsequence](array/0674-longest-continuous-increasing-subsequence) | Easy | [Java](array/0674-longest-continuous-increasing-subsequence/solution.java) |
 | 1431 | [Kids With the Greatest Number of Candies](array/1431-kids-with-the-greatest-number-of-candies) | Easy | [Java](array/1431-kids-with-the-greatest-number-of-candies/solution.java) |
+| 1470 | [Shuffle the Array](array/1470-shuffle-the-array) | Easy | [Java](array/1470-shuffle-the-array/solution.java) |
 | 2798 | [Number of Employees Who Met the Target](array/2798-number-of-employees-who-met-the-target) | Easy | [Java](array/2798-number-of-employees-who-met-the-target/solution.java) |
 
 ## Backtracking (16)
@@ -107,15 +108,17 @@ _Last synced 2026-12-29 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 3133 | [Minimum Array End](bit-manipulation/3133-minimum-array-end) | Medium | [Java](bit-manipulation/3133-minimum-array-end/solution.java) |
 | 3702 | [Longest Subsequence With Non-Zero Bitwise XOR](bit-manipulation/3702-longest-subsequence-with-non-zero-bitwise-xor) | Medium | [Java](bit-manipulation/3702-longest-subsequence-with-non-zero-bitwise-xor/solution.java) |
 
-## Bitmask (5)
+## Bitmask (7)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 473 | [Matchsticks to Square](bitmask/0473-matchsticks-to-square) | Medium | [Java](bitmask/0473-matchsticks-to-square/solution.java) |
 | 526 | [Beautiful Arrangement](bitmask/0526-beautiful-arrangement) | Medium | [Java](bitmask/0526-beautiful-arrangement/solution.java) |
+| 691 | [Stickers to Spell Word](bitmask/0691-stickers-to-spell-word) | Hard | [Java](bitmask/0691-stickers-to-spell-word/solution.java) |
 | 698 | [Partition to K Equal Sum Subsets](bitmask/0698-partition-to-k-equal-sum-subsets) | Medium | [Java](bitmask/0698-partition-to-k-equal-sum-subsets/solution.java) |
 | 805 | [Split Array With Same Average](bitmask/0805-split-array-with-same-average) | Hard | [Java](bitmask/0805-split-array-with-same-average/solution.java) |
 | 2002 | [Maximum Product of the Length of Two Palindromic Subsequences](bitmask/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) | Medium | [Java](bitmask/2002-maximum-product-of-the-length-of-two-palindromic-subsequences/solution.java) |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](bitmask/3530-maximum-profit-from-valid-topological-order-in-dag) | Hard | [Java](bitmask/3530-maximum-profit-from-valid-topological-order-in-dag/solution.java) |
 
 ## Breadth-First Search (8)
 
@@ -473,7 +476,7 @@ _Last synced 2026-12-29 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2181 | [Merge Nodes in Between Zeros](linked-list/2181-merge-nodes-in-between-zeros) | Medium | [Java](linked-list/2181-merge-nodes-in-between-zeros/solution.java) |
 | 2326 | [Spiral Matrix IV](linked-list/2326-spiral-matrix-iv) | Medium | [Java](linked-list/2326-spiral-matrix-iv/solution.java) |
 
-## Math (15)
+## Math (16)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -484,6 +487,7 @@ _Last synced 2026-12-29 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 319 | [Bulb Switcher](math/0319-bulb-switcher) | Medium | [Java](math/0319-bulb-switcher/solution.java) |
 | 453 | [Minimum Moves to Equal Array Elements](math/0453-minimum-moves-to-equal-array-elements) | Medium | [Java](math/0453-minimum-moves-to-equal-array-elements/solution.java) |
 | 1071 | [Greatest Common Divisor of Strings](math/1071-greatest-common-divisor-of-strings) | Easy | [Java](math/1071-greatest-common-divisor-of-strings/solution.java) |
+| 1523 | [Count Odd Numbers in an Interval Range](math/1523-count-odd-numbers-in-an-interval-range) | Easy | [Java](math/1523-count-odd-numbers-in-an-interval-range/solution.java) |
 | 1822 | [Sign of the Product of an Array](math/1822-sign-of-the-product-of-an-array) | Easy | [Java](math/1822-sign-of-the-product-of-an-array/solution.java) |
 | 2520 | [Count the Digits That Divide a Number](math/2520-count-the-digits-that-divide-a-number) | Easy | [Java](math/2520-count-the-digits-that-divide-a-number/solution.java) |
 | 2579 | [Count Total Number of Colored Cells](math/2579-count-total-number-of-colored-cells) | Medium | [Java](math/2579-count-total-number-of-colored-cells/solution.java) |
@@ -500,7 +504,7 @@ _Last synced 2026-12-29 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 36 | [Valid Sudoku](matrix/0036-valid-sudoku) | Medium | [Java](matrix/0036-valid-sudoku/solution.java) |
 | 48 | [Rotate Image](matrix/0048-rotate-image) | Medium | [Java](matrix/0048-rotate-image/solution.java) |
 | 54 | [Spiral Matrix](matrix/0054-spiral-matrix) | Medium | [Java](matrix/0054-spiral-matrix/solution.java) |
-| 73 | [Set Matrix Zeroes](matrix/0073-set-matrix-zeroes) | Medium | [C++](matrix/0073-set-matrix-zeroes/solution.cpp) |
+| 73 | [Set Matrix Zeroes](matrix/0073-set-matrix-zeroes) | Medium | [C++](matrix/0073-set-matrix-zeroes/solution.cpp) [Java](matrix/0073-set-matrix-zeroes/solution.java) |
 | 867 | [Transpose Matrix](matrix/0867-transpose-matrix) | Easy | [Java](matrix/0867-transpose-matrix/solution.java) |
 | 1672 | [Richest Customer Wealth](matrix/1672-richest-customer-wealth) | Easy | [Java](matrix/1672-richest-customer-wealth/solution.java) |
 | 2061 | [Number of Spaces Cleaning Robot Cleaned](matrix/2061-number-of-spaces-cleaning-robot-cleaned) | Medium | [Java](matrix/2061-number-of-spaces-cleaning-robot-cleaned/solution.java) |
@@ -605,7 +609,7 @@ _Last synced 2026-12-29 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 2213 | [Longest Substring of One Repeating Character](segment-tree/2213-longest-substring-of-one-repeating-character) | Hard | [Java](segment-tree/2213-longest-substring-of-one-repeating-character/solution.java) |
 | 2276 | [Count Integers in Intervals](segment-tree/2276-count-integers-in-intervals) | Hard | [Java](segment-tree/2276-count-integers-in-intervals/solution.java) |
 
-## Shortest Path (6)
+## Shortest Path (7)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -614,14 +618,16 @@ _Last synced 2026-12-29 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1334 | [Find the City With the Smallest Number of Neighbors at a Threshold Distance](shortest-path/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) | Medium | [Java](shortest-path/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/solution.java) |
 | 1368 | [Minimum Cost to Make at Least One Valid Path in a Grid](shortest-path/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) | Hard | [Java](shortest-path/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/solution.java) |
 | 1514 | [Path with Maximum Probability](shortest-path/1514-path-with-maximum-probability) | Medium | [Java](shortest-path/1514-path-with-maximum-probability/solution.java) |
+| 2473 | [Minimum Cost to Buy Apples](shortest-path/2473-minimum-cost-to-buy-apples) | Medium | [Java](shortest-path/2473-minimum-cost-to-buy-apples/solution.java) |
 | 2976 | [Minimum Cost to Convert String I](shortest-path/2976-minimum-cost-to-convert-string-i) | Medium | [Java](shortest-path/2976-minimum-cost-to-convert-string-i/solution.java) |
 
-## Simulation (12)
+## Simulation (13)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
 | 43 | [Multiply Strings](simulation/0043-multiply-strings) | Medium | [Java](simulation/0043-multiply-strings/solution.java) |
 | 68 | [Text Justification](simulation/0068-text-justification) | Hard | [Java](simulation/0068-text-justification/solution.java) |
+| 415 | [Add Strings](simulation/0415-add-strings) | Easy | [Java](simulation/0415-add-strings/solution.java) |
 | 657 | [Robot Return to Origin](simulation/0657-robot-return-to-origin) | Easy | [Java](simulation/0657-robot-return-to-origin/solution.java) |
 | 1518 | [Water Bottles](simulation/1518-water-bottles) | Easy | [Java](simulation/1518-water-bottles/solution.java) |
 | 1929 | [Concatenation of Array](simulation/1929-concatenation-of-array) | Easy | [Java](simulation/1929-concatenation-of-array/solution.java) |

@@ -282,6 +282,43 @@
       }
     ]
   },
+  "add-strings": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "415",
+      "paid_only": false,
+      "slug": "add-strings",
+      "title": "Add Strings",
+      "topics": [
+        [
+          "Math",
+          "math"
+        ],
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Simulation",
+          "simulation"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2227660407,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "44.5 MB",
+        "runtime": "4 ms",
+        "slug": "add-strings",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798569268,
+        "title": "Add Strings"
+      }
+    ]
+  },
   "add-two-numbers": {
     "question": {
       "difficulty": "Medium",
@@ -3253,6 +3290,35 @@
         "status": "Accepted",
         "timestamp": 1789359801,
         "title": "Count Nodes Equal to Average of Subtree"
+      }
+    ]
+  },
+  "count-odd-numbers-in-an-interval-range": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "1523",
+      "paid_only": false,
+      "slug": "count-odd-numbers-in-an-interval-range",
+      "title": "Count Odd Numbers in an Interval Range",
+      "topics": [
+        [
+          "Math",
+          "math"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2227563394,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "41.6 MB",
+        "runtime": "0 ms",
+        "slug": "count-odd-numbers-in-an-interval-range",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798561870,
+        "title": "Count Odd Numbers in an Interval Range"
       }
     ]
   },
@@ -11193,6 +11259,55 @@
       }
     ]
   },
+  "maximum-profit-from-valid-topological-order-in-dag": {
+    "question": {
+      "difficulty": "Hard",
+      "frontend_id": "3530",
+      "paid_only": false,
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "title": "Maximum Profit from Valid Topological Order in DAG",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ],
+        [
+          "Bit Manipulation",
+          "bit-manipulation"
+        ],
+        [
+          "Graph Theory",
+          "graph"
+        ],
+        [
+          "Topological Sort",
+          "topological-sort"
+        ],
+        [
+          "Bitmask",
+          "bitmask"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2227043261,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "153.5 MB",
+        "runtime": "618 ms",
+        "slug": "maximum-profit-from-valid-topological-order-in-dag",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798513224,
+        "title": "Maximum Profit from Valid Topological Order in DAG"
+      }
+    ]
+  },
   "maximum-score-of-non-overlapping-intervals": {
     "question": {
       "difficulty": "Hard",
@@ -12181,6 +12296,47 @@
       }
     ]
   },
+  "minimum-cost-to-buy-apples": {
+    "question": {
+      "difficulty": "Medium",
+      "frontend_id": "2473",
+      "paid_only": true,
+      "slug": "minimum-cost-to-buy-apples",
+      "title": "Minimum Cost to Buy Apples",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Graph Theory",
+          "graph"
+        ],
+        [
+          "Heap (Priority Queue)",
+          "heap-priority-queue"
+        ],
+        [
+          "Shortest Path",
+          "shortest-path"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2227679893,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "47.2 MB",
+        "runtime": "382 ms",
+        "slug": "minimum-cost-to-buy-apples",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798571547,
+        "title": "Minimum Cost to Buy Apples"
+      }
+    ]
+  },
   "minimum-cost-to-convert-string-i": {
     "question": {
       "difficulty": "Medium",
@@ -13041,15 +13197,15 @@
     },
     "submissions": [
       {
-        "id": 2191610172,
+        "id": 2227045421,
         "lang": "java",
         "lang_name": "Java",
-        "memory": "82.3 MB",
+        "memory": "82.6 MB",
         "runtime": "13 ms",
         "slug": "minimum-time-to-collect-all-apples-in-a-tree",
         "source": "leetcode",
         "status": "Accepted",
-        "timestamp": 1794093869,
+        "timestamp": 1798513624,
         "title": "Minimum Time to Collect All Apples in a Tree"
       }
     ]
@@ -17443,6 +17599,18 @@
         "status": "Accepted",
         "timestamp": 1788566040,
         "title": "Set Matrix Zeroes"
+      },
+      {
+        "id": 2227598526,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "47.2 MB",
+        "runtime": "1 ms",
+        "slug": "set-matrix-zeroes",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798564458,
+        "title": "Set Matrix Zeroes"
       }
     ]
   },
@@ -17663,6 +17831,35 @@
         "status": "Accepted",
         "timestamp": 1789936643,
         "title": "Shortest Path with Alternating Colors"
+      }
+    ]
+  },
+  "shuffle-the-array": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "1470",
+      "paid_only": false,
+      "slug": "shuffle-the-array",
+      "title": "Shuffle the Array",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2227665509,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "46 MB",
+        "runtime": "0 ms",
+        "slug": "shuffle-the-array",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798569817,
+        "title": "Shuffle the Array"
       }
     ]
   },
@@ -18816,6 +19013,63 @@
         "status": "Accepted",
         "timestamp": 1786082410,
         "title": "Step-By-Step Directions From a Binary Tree Node to Another"
+      }
+    ]
+  },
+  "stickers-to-spell-word": {
+    "question": {
+      "difficulty": "Hard",
+      "frontend_id": "691",
+      "paid_only": false,
+      "slug": "stickers-to-spell-word",
+      "title": "Stickers to Spell Word",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Dynamic Programming",
+          "dynamic-programming"
+        ],
+        [
+          "Backtracking",
+          "backtracking"
+        ],
+        [
+          "Bit Manipulation",
+          "bit-manipulation"
+        ],
+        [
+          "Memoization",
+          "memoization"
+        ],
+        [
+          "Bitmask",
+          "bitmask"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2227651851,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "46 MB",
+        "runtime": "18 ms",
+        "slug": "stickers-to-spell-word",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798568507,
+        "title": "Stickers to Spell Word"
       }
     ]
   },

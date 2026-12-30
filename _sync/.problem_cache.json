@@ -162,6 +162,27 @@
       ]
     ]
   },
+  "add-strings": {
+    "difficulty": "Easy",
+    "frontend_id": "415",
+    "paid_only": false,
+    "slug": "add-strings",
+    "title": "Add Strings",
+    "topics": [
+      [
+        "Math",
+        "math"
+      ],
+      [
+        "String",
+        "string"
+      ],
+      [
+        "Simulation",
+        "simulation"
+      ]
+    ]
+  },
   "add-two-numbers": {
     "difficulty": "Medium",
     "frontend_id": "2",
@@ -1855,6 +1876,19 @@
       [
         "Binary Tree",
         "binary-tree"
+      ]
+    ]
+  },
+  "count-odd-numbers-in-an-interval-range": {
+    "difficulty": "Easy",
+    "frontend_id": "1523",
+    "paid_only": false,
+    "slug": "count-odd-numbers-in-an-interval-range",
+    "title": "Count Odd Numbers in an Interval Range",
+    "topics": [
+      [
+        "Math",
+        "math"
       ]
     ]
   },
@@ -6617,6 +6651,39 @@
       ]
     ]
   },
+  "maximum-profit-from-valid-topological-order-in-dag": {
+    "difficulty": "Hard",
+    "frontend_id": "3530",
+    "paid_only": false,
+    "slug": "maximum-profit-from-valid-topological-order-in-dag",
+    "title": "Maximum Profit from Valid Topological Order in DAG",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ],
+      [
+        "Bit Manipulation",
+        "bit-manipulation"
+      ],
+      [
+        "Graph Theory",
+        "graph"
+      ],
+      [
+        "Topological Sort",
+        "topological-sort"
+      ],
+      [
+        "Bitmask",
+        "bitmask"
+      ]
+    ]
+  },
   "maximum-score-of-non-overlapping-intervals": {
     "difficulty": "Hard",
     "frontend_id": "3414",
@@ -7188,6 +7255,31 @@
       [
         "Dynamic Programming",
         "dynamic-programming"
+      ]
+    ]
+  },
+  "minimum-cost-to-buy-apples": {
+    "difficulty": "Medium",
+    "frontend_id": "2473",
+    "paid_only": true,
+    "slug": "minimum-cost-to-buy-apples",
+    "title": "Minimum Cost to Buy Apples",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Graph Theory",
+        "graph"
+      ],
+      [
+        "Heap (Priority Queue)",
+        "heap-priority-queue"
+      ],
+      [
+        "Shortest Path",
+        "shortest-path"
       ]
     ]
   },
@@ -10379,6 +10471,19 @@
       ]
     ]
   },
+  "shuffle-the-array": {
+    "difficulty": "Easy",
+    "frontend_id": "1470",
+    "paid_only": false,
+    "slug": "shuffle-the-array",
+    "title": "Shuffle the Array",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ]
+    ]
+  },
   "sign-of-the-product-of-an-array": {
     "difficulty": "Easy",
     "frontend_id": "1822",
@@ -11080,6 +11185,47 @@
       [
         "Lowest Common Ancestor",
         "lowest-common-ancestor"
+      ]
+    ]
+  },
+  "stickers-to-spell-word": {
+    "difficulty": "Hard",
+    "frontend_id": "691",
+    "paid_only": false,
+    "slug": "stickers-to-spell-word",
+    "title": "Stickers to Spell Word",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "String",
+        "string"
+      ],
+      [
+        "Dynamic Programming",
+        "dynamic-programming"
+      ],
+      [
+        "Backtracking",
+        "backtracking"
+      ],
+      [
+        "Bit Manipulation",
+        "bit-manipulation"
+      ],
+      [
+        "Memoization",
+        "memoization"
+      ],
+      [
+        "Bitmask",
+        "bitmask"
       ]
     ]
   },
