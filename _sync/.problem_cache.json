@@ -4874,6 +4874,31 @@
       ]
     ]
   },
+  "kth-distinct-string-in-an-array": {
+    "difficulty": "Easy",
+    "frontend_id": "2053",
+    "paid_only": false,
+    "slug": "kth-distinct-string-in-an-array",
+    "title": "Kth Distinct String in an Array",
+    "topics": [
+      [
+        "Array",
+        "array"
+      ],
+      [
+        "Hash Table",
+        "hash-table"
+      ],
+      [
+        "String",
+        "string"
+      ],
+      [
+        "Counting",
+        "counting"
+      ]
+    ]
+  },
   "kth-largest-element-in-a-stream": {
     "difficulty": "Easy",
     "frontend_id": "703",

@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**555 problems solved** &nbsp;·&nbsp; 151 Easy &nbsp;·&nbsp; 323 Medium &nbsp;·&nbsp; 81 Hard
+**556 problems solved** &nbsp;·&nbsp; 152 Easy &nbsp;·&nbsp; 323 Medium &nbsp;·&nbsp; 81 Hard
 
 Languages: C++, Java, MySQL
 
 41 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2026-12-31 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **11 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **179** active days
+🔥 **12 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **180** active days
 
-![1207 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-30)
+![1209 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-31)
 
-<sub>**1207** submissions in the last 53 weeks, by UTC day. Updated 2026-12-30.</sub>
+<sub>**1209** submissions in the last 53 weeks, by UTC day. Updated 2026-12-31.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (6)
@@ -148,6 +148,13 @@ _Last synced 2026-12-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1201 | [Ugly Number III](combinatorics/1201-ugly-number-iii) | Medium | [Java](combinatorics/1201-ugly-number-iii/solution.java) |
 | 1621 | [Number of Sets of K Non-Overlapping Line Segments](combinatorics/1621-number-of-sets-of-k-non-overlapping-line-segments) | Medium | [Java](combinatorics/1621-number-of-sets-of-k-non-overlapping-line-segments/solution.java) |
 | 1863 | [Sum of All Subset XOR Totals](combinatorics/1863-sum-of-all-subset-xor-totals) | Easy | [Java](combinatorics/1863-sum-of-all-subset-xor-totals/solution.java) |
+
+## Counting (2)
+
+| # | Problem | Difficulty | Solutions |
+| --- | --- | --- | --- |
+| 1512 | [Number of Good Pairs](counting/1512-number-of-good-pairs) | Easy | [Java](counting/1512-number-of-good-pairs/solution.java) |
+| 2053 | [Kth Distinct String in an Array](counting/2053-kth-distinct-string-in-an-array) | Easy | [Java](counting/2053-kth-distinct-string-in-an-array/solution.java) |
 
 ## Data Stream (10)
 
@@ -394,7 +401,7 @@ _Last synced 2026-12-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 705 | [Design HashSet](hash-function/0705-design-hashset) | Easy | [Java](hash-function/0705-design-hashset/solution.java) |
 | 706 | [Design HashMap](hash-function/0706-design-hashmap) | Easy | [Java](hash-function/0706-design-hashmap/solution.java) |
 
-## Hash Table (10)
+## Hash Table (9)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -405,7 +412,6 @@ _Last synced 2026-12-30 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 205 | [Isomorphic Strings](hash-table/0205-isomorphic-strings) | Easy | [Java](hash-table/0205-isomorphic-strings/solution.java) |
 | 929 | [Unique Email Addresses](hash-table/0929-unique-email-addresses) | Easy | [Java](hash-table/0929-unique-email-addresses/solution.java) |
 | 953 | [Verifying an Alien Dictionary](hash-table/0953-verifying-an-alien-dictionary) | Easy | [C++](hash-table/0953-verifying-an-alien-dictionary/solution.cpp) |
-| 1512 | [Number of Good Pairs](hash-table/1512-number-of-good-pairs) | Easy | [Java](hash-table/1512-number-of-good-pairs/solution.java) |
 | 3471 | [Find the Largest Almost Missing Integer](hash-table/3471-find-the-largest-almost-missing-integer) | Easy | [C++](hash-table/3471-find-the-largest-almost-missing-integer/solution.cpp) |
 | 3718 | [Smallest Missing Multiple of K](hash-table/3718-smallest-missing-multiple-of-k) | Easy | [Java](hash-table/3718-smallest-missing-multiple-of-k/solution.java) |
 

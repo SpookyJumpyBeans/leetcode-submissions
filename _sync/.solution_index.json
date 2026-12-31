@@ -8348,6 +8348,47 @@
       }
     ]
   },
+  "kth-distinct-string-in-an-array": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "2053",
+      "paid_only": false,
+      "slug": "kth-distinct-string-in-an-array",
+      "title": "Kth Distinct String in an Array",
+      "topics": [
+        [
+          "Array",
+          "array"
+        ],
+        [
+          "Hash Table",
+          "hash-table"
+        ],
+        [
+          "String",
+          "string"
+        ],
+        [
+          "Counting",
+          "counting"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2228462330,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "46.3 MB",
+        "runtime": "7 ms",
+        "slug": "kth-distinct-string-in-an-array",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798664990,
+        "title": "Kth Distinct String in an Array"
+      }
+    ]
+  },
   "kth-largest-element-in-a-stream": {
     "question": {
       "difficulty": "Easy",
