@@ -3308,6 +3308,19 @@
       ]
     ]
   },
+  "find-center-of-star-graph": {
+    "difficulty": "Easy",
+    "frontend_id": "1791",
+    "paid_only": false,
+    "slug": "find-center-of-star-graph",
+    "title": "Find Center of Star Graph",
+    "topics": [
+      [
+        "Graph Theory",
+        "graph"
+      ]
+    ]
+  },
   "find-champion-ii": {
     "difficulty": "Medium",
     "frontend_id": "2924",

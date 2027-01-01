@@ -6,22 +6,22 @@
 
 My accepted solutions, synced automatically from my LeetCode submission history and my NeetCode submissions. Problems are grouped by their primary topic tag. Let's get to 500 problems!
 
-**556 problems solved** &nbsp;·&nbsp; 152 Easy &nbsp;·&nbsp; 323 Medium &nbsp;·&nbsp; 81 Hard
+**557 problems solved** &nbsp;·&nbsp; 153 Easy &nbsp;·&nbsp; 323 Medium &nbsp;·&nbsp; 81 Hard
 
 Languages: C++, Java, MySQL
 
 41 solutions were solved on [NeetCode](https://neetcode.io)'s judge rather than LeetCode's, so they have no LeetCode submission; each is marked in its problem README.
 
-_Last synced 2026-12-31 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
+_Last synced 2027-01-01 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 
 <!-- leetcode-streak:start -->
 ### [LeetCode](https://leetcode.com/u/SpookyJumpyBeans/) streak
 
-🔥 **12 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **180** active days
+🔥 **13 day streak** (since Dec 19) &nbsp;·&nbsp; longest **29 days** &nbsp;·&nbsp; **153** active days
 
-![1209 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2026-12-31)
+![1210 submissions in the last 53 weeks](https://raw.githubusercontent.com/SpookyJumpyBeans/leetcode-submissions/main/_assets/submissions.svg?v=2027-01-01)
 
-<sub>**1209** submissions in the last 53 weeks, by UTC day. Updated 2026-12-31.</sub>
+<sub>**1210** submissions in the last 53 weeks, by UTC day. Updated 2027-01-01.</sub>
 <!-- leetcode-streak:end -->
 
 ## Array (6)
@@ -350,7 +350,7 @@ _Last synced 2026-12-31 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 836 | [Rectangle Overlap](geometry/0836-rectangle-overlap) | Easy | [Java](geometry/0836-rectangle-overlap/solution.java) |
 | 973 | [K Closest Points to Origin](geometry/0973-k-closest-points-to-origin) | Medium | [Java](geometry/0973-k-closest-points-to-origin/solution.java) |
 
-## Graph Theory (14)
+## Graph Theory (15)
 
 | # | Problem | Difficulty | Solutions |
 | --- | --- | --- | --- |
@@ -364,6 +364,7 @@ _Last synced 2026-12-31 by [`_sync`](_sync/) ([how it works](_sync/README.md))._
 | 1129 | [Shortest Path with Alternating Colors](graph/1129-shortest-path-with-alternating-colors) | Medium | [Java](graph/1129-shortest-path-with-alternating-colors/solution.java) |
 | 1203 | [Sort Items by Groups Respecting Dependencies](graph/1203-sort-items-by-groups-respecting-dependencies) | Hard | [Java](graph/1203-sort-items-by-groups-respecting-dependencies/solution.java) |
 | 1462 | [Course Schedule IV](graph/1462-course-schedule-iv) | Medium | [C++](graph/1462-course-schedule-iv/solution.cpp) |
+| 1791 | [Find Center of Star Graph](graph/1791-find-center-of-star-graph) | Easy | [Java](graph/1791-find-center-of-star-graph/solution.java) |
 | 2115 | [Find All Possible Recipes from Given Supplies](graph/2115-find-all-possible-recipes-from-given-supplies) | Medium | [Java](graph/2115-find-all-possible-recipes-from-given-supplies/solution.java) |
 | 2359 | [Find Closest Node to Given Two Nodes](graph/2359-find-closest-node-to-given-two-nodes) | Medium | [Java](graph/2359-find-closest-node-to-given-two-nodes/solution.java) |
 | 2392 | [Build a Matrix With Conditions](graph/2392-build-a-matrix-with-conditions) | Hard | [Java](graph/2392-build-a-matrix-with-conditions/solution.java) |

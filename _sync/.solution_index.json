@@ -5698,6 +5698,35 @@
       }
     ]
   },
+  "find-center-of-star-graph": {
+    "question": {
+      "difficulty": "Easy",
+      "frontend_id": "1791",
+      "paid_only": false,
+      "slug": "find-center-of-star-graph",
+      "title": "Find Center of Star Graph",
+      "topics": [
+        [
+          "Graph Theory",
+          "graph"
+        ]
+      ]
+    },
+    "submissions": [
+      {
+        "id": 2229073829,
+        "lang": "java",
+        "lang_name": "Java",
+        "memory": "110.4 MB",
+        "runtime": "0 ms",
+        "slug": "find-center-of-star-graph",
+        "source": "leetcode",
+        "status": "Accepted",
+        "timestamp": 1798743081,
+        "title": "Find Center of Star Graph"
+      }
+    ]
+  },
   "find-champion-ii": {
     "question": {
       "difficulty": "Medium",
