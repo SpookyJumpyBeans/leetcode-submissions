@@ -1,38 +1,30 @@
 // 278. First Bad Version
 // https://leetcode.com/problems/first-bad-version/
-// Easy | Java | Accepted 2022-08-06
-// Runtime 17 ms | Memory 38.9 MB
+// Easy | Java | Accepted 2027-01-01
+// Runtime 14 ms | Memory 41.8 MB
 
 /* The isBadVersion API is defined in the parent class VersionControl.
       boolean isBadVersion(int version); */
 
 public class Solution extends VersionControl {
-    public int firstBadVersion(int m) {
-        int first = 1;
-        int last = m;
-        while(first<last)
+    public int firstBadVersion(int n) {
+        int l = 1;
+        int r = n;
+        int ans = 0;
+        while(l<=r)
         {
-            int mid = first+(last-first)/2;
-            if(isBadVersion(mid)==false)
+            int mid = l + (r-l)/2;
+            if(isBadVersion(mid))
             {
-                first = mid + 1;
+                ans = mid;
+                r = mid-1;
             }
             else
             {
-                last = mid;
+                l = mid+1;
             }
+            
         }
-        return first;
+        return ans;
     }
 }
-/*
-   int start = 1;
-        int end = m;
-    while (start < end) {
-        int mid = start + (end-start) / 2;
-        if (!isBadVersion(mid)) start = mid + 1;
-        else end = mid;            
-    }        
-    return start;
-}
-*/
